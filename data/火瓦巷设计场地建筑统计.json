@@ -1,0 +1,5027 @@
+{
+  "assumptions": {
+    "cad_insunits": 0,
+    "cad_unit_declaration": "未声明物理单位",
+    "model_assumed_metres_per_cad_unit": 1,
+    "floor_height_m": 3,
+    "formula": "∑各屋面分区area_m2×base_z/3",
+    "footprint_formula": "∑各屋面分区area_m2，作为模型记录水平面积估算；非实测用地面积",
+    "slope_rise_not_added_to_floors": true,
+    "land_area_m2": null,
+    "historical_dates_verified": false,
+    "formal_protection_levels_verified": false,
+    "red_line_clip_applied": false,
+    "area_scope": "41组整组记录合计；未按用户红线裁剪，未纳入5边界组红线内部分"
+  },
+  "statistics": {
+    "target_model_groups": 41,
+    "roof_sections": 87,
+    "distinct_roof_source_labels": 86,
+    "original_cad_source_partitions": 84,
+    "floor_annotation_sources": {
+      "原始DWG": 60,
+      "合理推定": 24
+    },
+    "footprint_model_record_estimate_m2": 2710.5736873291166,
+    "gfa_estimate_m2": 4395.422967524347,
+    "legacy_footprint_sum_m2": 2710.742,
+    "naive_max_floor_overestimate_m2": 8.308600472166116,
+    "naive_max_floor_product_m2": 4403.731567996513,
+    "max_floor_distribution": {
+      "1": {
+        "groups": 22,
+        "footprint_m2": 1217.8749097951998,
+        "gfa_m2": 1217.8749097951998
+      },
+      "2": {
+        "groups": 17,
+        "footprint_m2": 1321.658450938819,
+        "gfa_m2": 2635.0083014054717
+      },
+      "3": {
+        "groups": 1,
+        "footprint_m2": 141.62155005671806,
+        "gfa_m2": 424.86465017015416
+      },
+      "4": {
+        "groups": 1,
+        "footprint_m2": 29.418776538380293,
+        "gfa_m2": 117.67510615352118
+      }
+    },
+    "roof_section_floor_distribution": {
+      "1": {
+        "roof_sections": 65,
+        "horizontal_area_m2": 1226.1835102673658,
+        "gfa_estimate_m2": 1226.1835102673658
+      },
+      "2": {
+        "roof_sections": 20,
+        "horizontal_area_m2": 1313.3498504666527,
+        "gfa_estimate_m2": 2626.6997009333054
+      },
+      "3": {
+        "roof_sections": 1,
+        "horizontal_area_m2": 141.62155005671806,
+        "gfa_estimate_m2": 424.86465017015416
+      },
+      "4": {
+        "roof_sections": 1,
+        "horizontal_area_m2": 29.418776538380293,
+        "gfa_estimate_m2": 117.67510615352117
+      }
+    },
+    "evidence_group_distribution": {
+      "原图与推定混合": 8,
+      "原始DWG": 28,
+      "合理推定": 5
+    },
+    "roof_type_distribution": {
+      "平屋顶": 39,
+      "双坡屋顶": 46,
+      "四坡屋顶": 2
+    },
+    "roof_material_distribution": {
+      "roof_flat": 39,
+      "roof_tile_red": 8,
+      "roof_metal": 18,
+      "roof_tile_dark": 14,
+      "roof_tile_light": 8
+    },
+    "windows": 579,
+    "doors": 51,
+    "shopfronts": 5,
+    "panes": 630,
+    "target_annotations_inside_traced_red": 41,
+    "target_source_polygons_with_fraction_below_0999": [
+      {
+        "pid": 40496,
+        "fraction": 0.9987942625206594
+      },
+      {
+        "pid": 40500,
+        "fraction": 0.9915877301256931
+      },
+      {
+        "pid": 40556,
+        "fraction": 0.9824188299146404
+      },
+      {
+        "pid": 40578,
+        "fraction": 0.9704181935365952
+      },
+      {
+        "pid": 40588,
+        "fraction": 0.9944511124812344
+      }
+    ],
+    "direct_cad_polygon_matches": 83,
+    "direct_cad_polygon_area_max_abs_delta": 0.014288180604971501,
+    "direct_cad_polygon_area_sum": 2432.3083646357495,
+    "direct_roof_record_area_sum": 2432.1193176940847,
+    "roof_records_without_exact_cad_polygon": [
+      {
+        "section_index": 23,
+        "pid": 40476,
+        "source": "2D6A6-余部",
+        "area_m2": 0.01075052831010792
+      },
+      {
+        "section_index": 24,
+        "pid": 40476,
+        "source": "2D6A6-余部",
+        "area_m2": 0.010102636286777725
+      },
+      {
+        "section_index": 81,
+        "pid": 40578,
+        "source": "2D83C-余部",
+        "area_m2": 0.006766470618008169
+      },
+      {
+        "section_index": 87,
+        "pid": 40624,
+        "source": "3180D-余部",
+        "area_m2": 278.4267499998177
+      }
+    ],
+    "raw_cad_pair_overlap_count": 0,
+    "raw_cad_pair_overlap_sum_units2": 0,
+    "opening_type_counts": {
+      "入户门": 41,
+      "窗": 579,
+      "商铺入口": 5,
+      "二层楼梯入口": 5
+    },
+    "evidence_partition_area_m2": {
+      "原始DWG": 2506.470578064279,
+      "合理推定": 204.1031092648384
+    },
+    "roof_type_horizontal_area_m2": {
+      "平屋顶": 236.65420882893733,
+      "双坡屋顶": 2386.7306029698266,
+      "四坡屋顶": 87.18887553035353
+    },
+    "max_coverage_error_record": 7.491229858658244e-14
+  },
+  "buildings": [
+    {
+      "pid": 40472,
+      "cad_representative_source": "2D0D4",
+      "model_name": "建筑001｜2D0D4｜2层",
+      "original_cad_sources": [
+        "2D0C1",
+        "2D0B9",
+        "2D0CC",
+        "2D0D4"
+      ],
+      "source_count": 4,
+      "roof_section_count": 4,
+      "floor_range": [
+        1.0,
+        2.0
+      ],
+      "max_floors": 2.0,
+      "height_base_m": 6.0,
+      "floor_area_partition_m2": {
+        "1": 8.308600472166152,
+        "2": 119.10336027306735
+      },
+      "footprint_record_estimate_m2": 127.4119607452335,
+      "gfa_estimate_m2": 246.51532101830085,
+      "legacy_footprint_m2": 127.415,
+      "area_delta_new_minus_legacy_m2": -0.0030392547665059055,
+      "naive_max_floor_product_m2": 254.823921490467,
+      "naive_overestimate_m2": 8.308600472166148,
+      "floor_evidence_class": "原图与推定混合",
+      "source_annotation_counts": {
+        "合理推定": 1,
+        "原始DWG": 3
+      },
+      "roof_type_section_counts": {
+        "平屋顶": 3,
+        "双坡屋顶": 1
+      },
+      "windows": 36,
+      "doors": 1,
+      "shopfronts": 0,
+      "opening_floor_counts": {
+        "1": {
+          "门": 1,
+          "窗": 18
+        },
+        "2": {
+          "窗": 18
+        }
+      },
+      "cad_names": [
+        "江苏省外经厅宿舍"
+      ],
+      "cad_addresses": [
+        "火瓦巷25号"
+      ],
+      "cad_xdata_raw": [
+        "江苏省外经厅宿舍,混,1,火瓦巷25号,13,-99,未知,1",
+        "江苏省外经厅宿舍,混,2,火瓦巷25号,13,-99,未知,1"
+      ],
+      "historical_date": null,
+      "legal_protection_level": null,
+      "representative_annotation_inside_traced_red": true,
+      "representative_annotation_distance_to_red_pixels": 113.1456846894723,
+      "source_closed_polygon_area_fraction_inside_traced_red": 1.0000000000000977,
+      "red_scope_source_checks": [
+        {
+          "source": "2D0B9",
+          "raw_area": 7.03883828637237,
+          "inside_red_fraction": 1.0
+        },
+        {
+          "source": "2D0C1",
+          "raw_area": 1.2715512365606911,
+          "inside_red_fraction": 1.0
+        },
+        {
+          "source": "2D0D4",
+          "raw_area": 108.74157518681764,
+          "inside_red_fraction": 1.0000000000001146
+        },
+        {
+          "source": "2D0CC",
+          "raw_area": 10.367762633875575,
+          "inside_red_fraction": 1.0
+        }
+      ],
+      "sections": [
+        {
+          "section_index": 1,
+          "source": "2D0B9",
+          "area_m2": 7.037138001000688,
+          "base_z_m": 3.0,
+          "floors": 1.0,
+          "gfa_estimate_m2": 7.037138001000688,
+          "roof_type": "平屋顶",
+          "roof_material": "roof_flat",
+          "roof_rise_m": 0.24,
+          "roof_coverage_error": 0,
+          "floor_evidence_source": "原始DWG",
+          "floor_annotation_handle": "2D921",
+          "floor_annotation_text": "混1",
+          "floor_evidence_mapping": "逐分区直接对应建筑层数清单",
+          "cad_horizontal_area": 7.03883828637237,
+          "cad_area_delta": -0.0017002853716823196
+        },
+        {
+          "section_index": 2,
+          "source": "2D0C1",
+          "area_m2": 1.2714624711654627,
+          "base_z_m": 3.0,
+          "floors": 1.0,
+          "gfa_estimate_m2": 1.2714624711654627,
+          "roof_type": "平屋顶",
+          "roof_material": "roof_flat",
+          "roof_rise_m": 0.24,
+          "roof_coverage_error": 0,
+          "floor_evidence_source": "合理推定",
+          "floor_annotation_handle": "",
+          "floor_annotation_text": "",
+          "floor_evidence_mapping": "逐分区直接对应建筑层数清单",
+          "cad_horizontal_area": 1.2715512365606911,
+          "cad_area_delta": -8.876539522839622e-05
+        },
+        {
+          "section_index": 3,
+          "source": "2D0D4",
+          "area_m2": 108.73630452686722,
+          "base_z_m": 6.0,
+          "floors": 2.0,
+          "gfa_estimate_m2": 217.47260905373443,
+          "roof_type": "双坡屋顶",
+          "roof_material": "roof_tile_red",
+          "roof_rise_m": 1.432063999064992,
+          "roof_coverage_error": 4.884981308350689e-14,
+          "floor_evidence_source": "原始DWG",
+          "floor_annotation_handle": "2D91F",
+          "floor_annotation_text": "混2",
+          "floor_evidence_mapping": "逐分区直接对应建筑层数清单",
+          "cad_horizontal_area": 108.74157518681764,
+          "cad_area_delta": -0.005270659950426193
+        },
+        {
+          "section_index": 4,
+          "source": "2D0CC",
+          "area_m2": 10.367055746200132,
+          "base_z_m": 6.0,
+          "floors": 2.0,
+          "gfa_estimate_m2": 20.734111492400263,
+          "roof_type": "平屋顶",
+          "roof_material": "roof_flat",
+          "roof_rise_m": 0.24,
+          "roof_coverage_error": 0,
+          "floor_evidence_source": "原始DWG",
+          "floor_annotation_handle": "2D920",
+          "floor_annotation_text": "混2",
+          "floor_evidence_mapping": "逐分区直接对应建筑层数清单",
+          "cad_horizontal_area": 10.367762633875575,
+          "cad_area_delta": -0.0007068876754434683
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "pid": 40474,
+      "cad_representative_source": "2D63C",
+      "model_name": "建筑003｜2D63C｜1层",
+      "original_cad_sources": [
+        "2D77A",
+        "2D63C"
+      ],
+      "source_count": 2,
+      "roof_section_count": 2,
+      "floor_range": [
+        1.0,
+        1.0
+      ],
+      "max_floors": 1.0,
+      "height_base_m": 3.0,
+      "floor_area_partition_m2": {
+        "1": 9.24601209702523
+      },
+      "footprint_record_estimate_m2": 9.24601209702523,
+      "gfa_estimate_m2": 9.24601209702523,
+      "legacy_footprint_m2": 9.247,
+      "area_delta_new_minus_legacy_m2": -0.0009879029747690282,
+      "naive_max_floor_product_m2": 9.24601209702523,
+      "naive_overestimate_m2": 0.0,
+      "floor_evidence_class": "原图与推定混合",
+      "source_annotation_counts": {
+        "合理推定": 1,
+        "原始DWG": 1
+      },
+      "roof_type_section_counts": {
+        "四坡屋顶": 1,
+        "平屋顶": 1
+      },
+      "windows": 3,
+      "doors": 1,
+      "shopfronts": 0,
+      "opening_floor_counts": {
+        "1": {
+          "门": 1,
+          "窗": 3
+        }
+      },
+      "cad_names": [],
+      "cad_addresses": [
+        "火瓦巷24号"
+      ],
+      "cad_xdata_raw": [
+        "未知,砖,1,未知,10,-99,未知,1",
+        "未知,砖,1,火瓦巷24号,12,-99,未知,1"
+      ],
+      "historical_date": null,
+      "legal_protection_level": null,
+      "representative_annotation_inside_traced_red": true,
+      "representative_annotation_distance_to_red_pixels": 119.23500848302656,
+      "source_closed_polygon_area_fraction_inside_traced_red": 0.9999999999950988,
+      "red_scope_source_checks": [
+        {
+          "source": "2D63C",
+          "raw_area": 7.373521449496455,
+          "inside_red_fraction": 0.999999999993853
+        },
+        {
+          "source": "2D77A",
+          "raw_area": 1.8742994102693966,
+          "inside_red_fraction": 1.0
+        }
+      ],
+      "sections": [
+        {
+          "section_index": 5,
+          "source": "2D63C",
+          "area_m2": 7.372014243876745,
+          "base_z_m": 3.0,
+          "floors": 1.0,
+          "gfa_estimate_m2": 7.372014243876745,
+          "roof_type": "四坡屋顶",
+          "roof_material": "roof_metal",
+          "roof_rise_m": 0.6179149020612935,
+          "roof_coverage_error": 0.0,
+          "floor_evidence_source": "原始DWG",
+          "floor_annotation_handle": "2D9FA",
+          "floor_annotation_text": "1",
+          "floor_evidence_mapping": "逐分区直接对应建筑层数清单",
+          "cad_horizontal_area": 7.373521449496455,
+          "cad_area_delta": -0.0015072056197107386
+        },
+        {
+          "section_index": 6,
+          "source": "2D77A",
+          "area_m2": 1.8739978531484862,
+          "base_z_m": 3.0,
+          "floors": 1.0,
+          "gfa_estimate_m2": 1.8739978531484862,
+          "roof_type": "平屋顶",
+          "roof_material": "roof_flat",
+          "roof_rise_m": 0.24,
+          "roof_coverage_error": 0,
+          "floor_evidence_source": "合理推定",
+          "floor_annotation_handle": "",
+          "floor_annotation_text": "",
+          "floor_evidence_mapping": "逐分区直接对应建筑层数清单",
+          "cad_horizontal_area": 1.8742994102693966,
+          "cad_area_delta": -0.00030155712091040066
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "pid": 40475,
+      "cad_representative_source": "2DA31",
+      "model_name": "建筑004｜2DA31｜1层",
+      "original_cad_sources": [
+        "2DA31"
+      ],
+      "source_count": 1,
+      "roof_section_count": 1,
+      "floor_range": [
+        1.0,
+        1.0
+      ],
+      "max_floors": 1.0,
+      "height_base_m": 3.0,
+      "floor_area_partition_m2": {
+        "1": 2.2426786486825923
+      },
+      "footprint_record_estimate_m2": 2.2426786486825923,
+      "gfa_estimate_m2": 2.2426786486825923,
+      "legacy_footprint_m2": 2.244,
+      "area_delta_new_minus_legacy_m2": -0.0013213513174079594,
+      "naive_max_floor_product_m2": 2.2426786486825923,
+      "naive_overestimate_m2": 0.0,
+      "floor_evidence_class": "原始DWG",
+      "source_annotation_counts": {
+        "原始DWG": 1
+      },
+      "roof_type_section_counts": {
+        "平屋顶": 1
+      },
+      "windows": 2,
+      "doors": 1,
+      "shopfronts": 0,
+      "opening_floor_counts": {
+        "1": {
+          "门": 1,
+          "窗": 2
+        }
+      },
+      "cad_names": [],
+      "cad_addresses": [
+        "火瓦巷18号"
+      ],
+      "cad_xdata_raw": [
+        "未知,砖,1,火瓦巷18号,12,-99,未知,1"
+      ],
+      "historical_date": null,
+      "legal_protection_level": null,
+      "representative_annotation_inside_traced_red": true,
+      "representative_annotation_distance_to_red_pixels": 48.28621762563471,
+      "source_closed_polygon_area_fraction_inside_traced_red": 0.9999999999982355,
+      "red_scope_source_checks": [
+        {
+          "source": "2DA31",
+          "raw_area": 2.2434936886267955,
+          "inside_red_fraction": 0.9999999999982355
+        }
+      ],
+      "sections": [
+        {
+          "section_index": 7,
+          "source": "2DA31",
+          "area_m2": 2.2426786486825923,
+          "base_z_m": 3.0,
+          "floors": 1.0,
+          "gfa_estimate_m2": 2.2426786486825923,
+          "roof_type": "平屋顶",
+          "roof_material": "roof_flat",
+          "roof_rise_m": 0.24,
+          "roof_coverage_error": 0,
+          "floor_evidence_source": "原始DWG",
+          "floor_annotation_handle": "2DA37",
+          "floor_annotation_text": "1",
+          "floor_evidence_mapping": "逐分区直接对应建筑层数清单",
+          "cad_horizontal_area": 2.2434936886267955,
+          "cad_area_delta": -0.0008150399442032885
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "pid": 40476,
+      "cad_representative_source": "2D6A6",
+      "model_name": "建筑005｜2D6A6｜1层",
+      "original_cad_sources": [
+        "2D610",
+        "2D5BE",
+        "2D57E",
+        "2D74E",
+        "2D5DA",
+        "2D616",
+        "2D5B5",
+        "2D5E1",
+        "2D5E7",
+        "2D813",
+        "2D5D3",
+        "2D5A8",
+        "2D59F",
+        "2D5C4",
+        "2D6A6"
+      ],
+      "source_count": 15,
+      "roof_section_count": 17,
+      "floor_range": [
+        1.0,
+        1.0
+      ],
+      "max_floors": 1.0,
+      "height_base_m": 3.0,
+      "floor_area_partition_m2": {
+        "1": 343.03247572727616
+      },
+      "footprint_record_estimate_m2": 343.03247572727616,
+      "gfa_estimate_m2": 343.03247572727616,
+      "legacy_footprint_m2": 343.05,
+      "area_delta_new_minus_legacy_m2": -0.017524272723846934,
+      "naive_max_floor_product_m2": 343.03247572727616,
+      "naive_overestimate_m2": 0.0,
+      "floor_evidence_class": "原图与推定混合",
+      "source_annotation_counts": {
+        "合理推定": 8,
+        "原始DWG": 7
+      },
+      "roof_type_section_counts": {
+        "双坡屋顶": 10,
+        "平屋顶": 7
+      },
+      "windows": 41,
+      "doors": 4,
+      "shopfronts": 0,
+      "opening_floor_counts": {
+        "1": {
+          "门": 4,
+          "窗": 41
+        }
+      },
+      "cad_names": [],
+      "cad_addresses": [
+        "火瓦巷18号"
+      ],
+      "cad_xdata_raw": [
+        "未知,砖,1,未知,10,-99,未知,1",
+        "未知,砖,1,火瓦巷18号,10,-99,未知,1",
+        "未知,砖,1,火瓦巷18号,12,-99,未知,1"
+      ],
+      "historical_date": null,
+      "legal_protection_level": null,
+      "representative_annotation_inside_traced_red": true,
+      "representative_annotation_distance_to_red_pixels": 122.50855201345378,
+      "source_closed_polygon_area_fraction_inside_traced_red": 0.9999999999992911,
+      "red_scope_source_checks": [
+        {
+          "source": "2D6A6",
+          "raw_area": 95.89895633478898,
+          "inside_red_fraction": 0.99999999999832
+        },
+        {
+          "source": "2D5C4",
+          "raw_area": 86.0843371150489,
+          "inside_red_fraction": 1.0000000000015554
+        },
+        {
+          "source": "2D59F",
+          "raw_area": 38.02258082816594,
+          "inside_red_fraction": 1.000000000004719
+        },
+        {
+          "source": "2D5A8",
+          "raw_area": 35.448645558128774,
+          "inside_red_fraction": 1.0000000000027405
+        },
+        {
+          "source": "2D5D3",
+          "raw_area": 17.321098106755308,
+          "inside_red_fraction": 0.9999999999902282
+        },
+        {
+          "source": "2D813",
+          "raw_area": 15.949329107793158,
+          "inside_red_fraction": 0.9999999999846021
+        },
+        {
+          "source": "2D5E7",
+          "raw_area": 11.251156995047774,
+          "inside_red_fraction": 1.0000000000000002
+        },
+        {
+          "source": "2D5E1",
+          "raw_area": 10.059288888890997,
+          "inside_red_fraction": 1.0
+        },
+        {
+          "source": "2D5B5",
+          "raw_area": 9.490180612479787,
+          "inside_red_fraction": 1.0000000000005718
+        },
+        {
+          "source": "2D616",
+          "raw_area": 8.226245141357152,
+          "inside_red_fraction": 0.9999999999898109
+        },
+        {
+          "source": "2D5DA",
+          "raw_area": 5.3116844164965045,
+          "inside_red_fraction": 1.0
+        },
+        {
+          "source": "2D74E",
+          "raw_area": 2.666874448315271,
+          "inside_red_fraction": 1.0
+        },
+        {
+          "source": "2D57E",
+          "raw_area": 2.55896885993432,
+          "inside_red_fraction": 1.000000000000316
+        },
+        {
+          "source": "2D5BE",
+          "raw_area": 2.478243817729506,
+          "inside_red_fraction": 0.9999999999999436
+        },
+        {
+          "source": "2D610",
+          "raw_area": 2.268342626984226,
+          "inside_red_fraction": 1.0
+        }
+      ],
+      "sections": [
+        {
+          "section_index": 8,
+          "source": "2D6A6",
+          "area_m2": 95.89477649857075,
+          "base_z_m": 3.0,
+          "floors": 1.0,
+          "gfa_estimate_m2": 95.89477649857075,
+          "roof_type": "双坡屋顶",
+          "roof_material": "roof_tile_dark",
+          "roof_rise_m": 2.069366961210495,
+          "roof_coverage_error": 6.117328865684613e-14,
+          "floor_evidence_source": "原始DWG",
+          "floor_annotation_handle": "2D9E9",
+          "floor_annotation_text": "1",
+          "floor_evidence_mapping": "逐分区直接对应建筑层数清单",
+          "cad_horizontal_area": 95.89895633478898,
+          "cad_area_delta": -0.004179836218227706
+        },
+        {
+          "section_index": 9,
+          "source": "2D5C4",
+          "area_m2": 86.07058521386082,
+          "base_z_m": 3.0,
+          "floors": 1.0,
+          "gfa_estimate_m2": 86.07058521386082,
+          "roof_type": "双坡屋顶",
+          "roof_material": "roof_metal",
+          "roof_rise_m": 2.5718177070535573,
+          "roof_coverage_error": 7.491229858658244e-14,
+          "floor_evidence_source": "原始DWG",
+          "floor_annotation_handle": "2D9E2",
+          "floor_annotation_text": "1",
+          "floor_evidence_mapping": "逐分区直接对应建筑层数清单",
+          "cad_horizontal_area": 86.0843371150489,
+          "cad_area_delta": -0.01375190118807268
+        },
+        {
+          "section_index": 10,
+          "source": "2D59F",
+          "area_m2": 38.022580828345376,
+          "base_z_m": 3.0,
+          "floors": 1.0,
+          "gfa_estimate_m2": 38.022580828345376,
+          "roof_type": "双坡屋顶",
+          "roof_material": "roof_metal",
+          "roof_rise_m": 1.2463478504911576,
+          "roof_coverage_error": 2.9753977059954195e-14,
+          "floor_evidence_source": "原始DWG",
+          "floor_annotation_handle": "2D9E3",
+          "floor_annotation_text": "1",
+          "floor_evidence_mapping": "逐分区直接对应建筑层数清单",
+          "cad_horizontal_area": 38.02258082816594,
+          "cad_area_delta": 1.794333570614981e-10
+        },
+        {
+          "section_index": 11,
+          "source": "2D5A8",
+          "area_m2": 35.44732554197543,
+          "base_z_m": 3.0,
+          "floors": 1.0,
+          "gfa_estimate_m2": 35.44732554197543,
+          "roof_type": "双坡屋顶",
+          "roof_material": "roof_tile_dark",
+          "roof_rise_m": 1.072643706945815,
+          "roof_coverage_error": 1.9539925233402755e-14,
+          "floor_evidence_source": "原始DWG",
+          "floor_annotation_handle": "2D9E1",
+          "floor_annotation_text": "1",
+          "floor_evidence_mapping": "逐分区直接对应建筑层数清单",
+          "cad_horizontal_area": 35.448645558128774,
+          "cad_area_delta": -0.0013200161533433175
+        },
+        {
+          "section_index": 12,
+          "source": "2D5D3",
+          "area_m2": 17.319151364094377,
+          "base_z_m": 3.0,
+          "floors": 1.0,
+          "gfa_estimate_m2": 17.319151364094377,
+          "roof_type": "双坡屋顶",
+          "roof_material": "roof_tile_dark",
+          "roof_rise_m": 0.8737449388985912,
+          "roof_coverage_error": 2.0539125955565396e-14,
+          "floor_evidence_source": "原始DWG",
+          "floor_annotation_handle": "2D9E0",
+          "floor_annotation_text": "1",
+          "floor_evidence_mapping": "逐分区直接对应建筑层数清单",
+          "cad_horizontal_area": 17.321098106755308,
+          "cad_area_delta": -0.0019467426609303118
+        },
+        {
+          "section_index": 13,
+          "source": "2D813",
+          "area_m2": 15.947604056302703,
+          "base_z_m": 3.0,
+          "floors": 1.0,
+          "gfa_estimate_m2": 15.947604056302703,
+          "roof_type": "双坡屋顶",
+          "roof_material": "roof_metal",
+          "roof_rise_m": 0.9616611409995395,
+          "roof_coverage_error": 2.298161660974074e-14,
+          "floor_evidence_source": "原始DWG",
+          "floor_annotation_handle": "2D9DF",
+          "floor_annotation_text": "1",
+          "floor_evidence_mapping": "逐分区直接对应建筑层数清单",
+          "cad_horizontal_area": 15.949329107793158,
+          "cad_area_delta": -0.0017250514904549874
+        },
+        {
+          "section_index": 14,
+          "source": "2D5E7",
+          "area_m2": 11.250924697916506,
+          "base_z_m": 3.0,
+          "floors": 1.0,
+          "gfa_estimate_m2": 11.250924697916506,
+          "roof_type": "双坡屋顶",
+          "roof_material": "roof_metal",
+          "roof_rise_m": 0.8198049326503862,
+          "roof_coverage_error": 1.787459069646502e-14,
+          "floor_evidence_source": "合理推定",
+          "floor_annotation_handle": "",
+          "floor_annotation_text": "",
+          "floor_evidence_mapping": "逐分区直接对应建筑层数清单",
+          "cad_horizontal_area": 11.251156995047774,
+          "cad_area_delta": -0.00023229713126760032
+        },
+        {
+          "section_index": 15,
+          "source": "2D5E1",
+          "area_m2": 10.05903070043339,
+          "base_z_m": 3.0,
+          "floors": 1.0,
+          "gfa_estimate_m2": 10.05903070043339,
+          "roof_type": "双坡屋顶",
+          "roof_material": "roof_metal",
+          "roof_rise_m": 0.7031600277551591,
+          "roof_coverage_error": 2.040034807748725e-14,
+          "floor_evidence_source": "合理推定",
+          "floor_annotation_handle": "",
+          "floor_annotation_text": "",
+          "floor_evidence_mapping": "逐分区直接对应建筑层数清单",
+          "cad_horizontal_area": 10.059288888890997,
+          "cad_area_delta": -0.00025818845760738895
+        },
+        {
+          "section_index": 16,
+          "source": "2D5B5",
+          "area_m2": 9.495356883376445,
+          "base_z_m": 3.0,
+          "floors": 1.0,
+          "gfa_estimate_m2": 9.495356883376445,
+          "roof_type": "双坡屋顶",
+          "roof_material": "roof_metal",
+          "roof_rise_m": 0.7203690728788907,
+          "roof_coverage_error": 3.3306690738754696e-16,
+          "floor_evidence_source": "原始DWG",
+          "floor_annotation_handle": "2D9DC",
+          "floor_annotation_text": "1",
+          "floor_evidence_mapping": "逐分区直接对应建筑层数清单",
+          "cad_horizontal_area": 9.490180612479787,
+          "cad_area_delta": 0.005176270896658508
+        },
+        {
+          "section_index": 17,
+          "source": "2D616",
+          "area_m2": 8.225470891695279,
+          "base_z_m": 3.0,
+          "floors": 1.0,
+          "gfa_estimate_m2": 8.225470891695279,
+          "roof_type": "双坡屋顶",
+          "roof_material": "roof_metal",
+          "roof_rise_m": 0.5856564137326838,
+          "roof_coverage_error": 1.4206517906512062e-14,
+          "floor_evidence_source": "合理推定",
+          "floor_annotation_handle": "",
+          "floor_annotation_text": "",
+          "floor_evidence_mapping": "逐分区直接对应建筑层数清单",
+          "cad_horizontal_area": 8.226245141357152,
+          "cad_area_delta": -0.0007742496618732275
+        },
+        {
+          "section_index": 18,
+          "source": "2D5DA",
+          "area_m2": 5.309054064613446,
+          "base_z_m": 3.0,
+          "floors": 1.0,
+          "gfa_estimate_m2": 5.309054064613446,
+          "roof_type": "平屋顶",
+          "roof_material": "roof_flat",
+          "roof_rise_m": 0.24,
+          "roof_coverage_error": 0,
+          "floor_evidence_source": "合理推定",
+          "floor_annotation_handle": "",
+          "floor_annotation_text": "",
+          "floor_evidence_mapping": "逐分区直接对应建筑层数清单",
+          "cad_horizontal_area": 5.3116844164965045,
+          "cad_area_delta": -0.0026303518830586015
+        },
+        {
+          "section_index": 19,
+          "source": "2D74E",
+          "area_m2": 2.6662544856592127,
+          "base_z_m": 3.0,
+          "floors": 1.0,
+          "gfa_estimate_m2": 2.6662544856592127,
+          "roof_type": "平屋顶",
+          "roof_material": "roof_flat",
+          "roof_rise_m": 0.24,
+          "roof_coverage_error": 0,
+          "floor_evidence_source": "合理推定",
+          "floor_annotation_handle": "",
+          "floor_annotation_text": "",
+          "floor_evidence_mapping": "逐分区直接对应建筑层数清单",
+          "cad_horizontal_area": 2.666874448315271,
+          "cad_area_delta": -0.0006199626560583482
+        },
+        {
+          "section_index": 20,
+          "source": "2D57E",
+          "area_m2": 2.5583900023222164,
+          "base_z_m": 3.0,
+          "floors": 1.0,
+          "gfa_estimate_m2": 2.5583900023222164,
+          "roof_type": "平屋顶",
+          "roof_material": "roof_flat",
+          "roof_rise_m": 0.24,
+          "roof_coverage_error": 0,
+          "floor_evidence_source": "合理推定",
+          "floor_annotation_handle": "",
+          "floor_annotation_text": "",
+          "floor_evidence_mapping": "逐分区直接对应建筑层数清单",
+          "cad_horizontal_area": 2.55896885993432,
+          "cad_area_delta": -0.0005788576121035227
+        },
+        {
+          "section_index": 21,
+          "source": "2D5BE",
+          "area_m2": 2.477323117461726,
+          "base_z_m": 3.0,
+          "floors": 1.0,
+          "gfa_estimate_m2": 2.477323117461726,
+          "roof_type": "平屋顶",
+          "roof_material": "roof_flat",
+          "roof_rise_m": 0.24,
+          "roof_coverage_error": 0,
+          "floor_evidence_source": "合理推定",
+          "floor_annotation_handle": "",
+          "floor_annotation_text": "",
+          "floor_evidence_mapping": "逐分区直接对应建筑层数清单",
+          "cad_horizontal_area": 2.478243817729506,
+          "cad_area_delta": -0.0009207002677800169
+        },
+        {
+          "section_index": 22,
+          "source": "2D610",
+          "area_m2": 2.2677942160516653,
+          "base_z_m": 3.0,
+          "floors": 1.0,
+          "gfa_estimate_m2": 2.2677942160516653,
+          "roof_type": "平屋顶",
+          "roof_material": "roof_flat",
+          "roof_rise_m": 0.24,
+          "roof_coverage_error": 0,
+          "floor_evidence_source": "合理推定",
+          "floor_annotation_handle": "",
+          "floor_annotation_text": "",
+          "floor_evidence_mapping": "逐分区直接对应建筑层数清单",
+          "cad_horizontal_area": 2.268342626984226,
+          "cad_area_delta": -0.000548410932560639
+        },
+        {
+          "section_index": 23,
+          "source": "2D6A6-余部",
+          "area_m2": 0.01075052831010792,
+          "base_z_m": 3.0,
+          "floors": 1.0,
+          "gfa_estimate_m2": 0.01075052831010792,
+          "roof_type": "平屋顶",
+          "roof_material": "roof_flat",
+          "roof_rise_m": 0.24,
+          "roof_coverage_error": 0,
+          "floor_evidence_source": "原始DWG",
+          "floor_annotation_handle": "2D9E9",
+          "floor_annotation_text": "1",
+          "floor_evidence_mapping": "余部分段沿用对应建筑/分区层数；不是新增CAD标注",
+          "cad_horizontal_area": null,
+          "cad_area_delta": null
+        },
+        {
+          "section_index": 24,
+          "source": "2D6A6-余部",
+          "area_m2": 0.010102636286777725,
+          "base_z_m": 3.0,
+          "floors": 1.0,
+          "gfa_estimate_m2": 0.010102636286777725,
+          "roof_type": "平屋顶",
+          "roof_material": "roof_flat",
+          "roof_rise_m": 0.24,
+          "roof_coverage_error": 0,
+          "floor_evidence_source": "原始DWG",
+          "floor_annotation_handle": "2D9E9",
+          "floor_annotation_text": "1",
+          "floor_evidence_mapping": "余部分段沿用对应建筑/分区层数；不是新增CAD标注",
+          "cad_horizontal_area": null,
+          "cad_area_delta": null
+        }
+      ],
+      "notes": "；有微小余部分段且source标签重复，须按记录序号区分"
+    },
+    {
+      "pid": 40478,
+      "cad_representative_source": "2D6C3",
+      "model_name": "建筑007｜2D6C3｜1层",
+      "original_cad_sources": [
+        "2D6C3"
+      ],
+      "source_count": 1,
+      "roof_section_count": 1,
+      "floor_range": [
+        1.0,
+        1.0
+      ],
+      "max_floors": 1.0,
+      "height_base_m": 3.0,
+      "floor_area_partition_m2": {
+        "1": 2.9649990886801136
+      },
+      "footprint_record_estimate_m2": 2.9649990886801136,
+      "gfa_estimate_m2": 2.964999088680114,
+      "legacy_footprint_m2": 2.966,
+      "area_delta_new_minus_legacy_m2": -0.001000911319886555,
+      "naive_max_floor_product_m2": 2.9649990886801136,
+      "naive_overestimate_m2": -4.440892098500626e-16,
+      "floor_evidence_class": "原始DWG",
+      "source_annotation_counts": {
+        "原始DWG": 1
+      },
+      "roof_type_section_counts": {
+        "平屋顶": 1
+      },
+      "windows": 2,
+      "doors": 1,
+      "shopfronts": 0,
+      "opening_floor_counts": {
+        "1": {
+          "门": 1,
+          "窗": 2
+        }
+      },
+      "cad_names": [],
+      "cad_addresses": [
+        "火瓦巷18号"
+      ],
+      "cad_xdata_raw": [
+        "未知,砖,1,火瓦巷18号,12,-99,未知,1"
+      ],
+      "historical_date": null,
+      "legal_protection_level": null,
+      "representative_annotation_inside_traced_red": true,
+      "representative_annotation_distance_to_red_pixels": 200.2455799057177,
+      "source_closed_polygon_area_fraction_inside_traced_red": 1.0,
+      "red_scope_source_checks": [
+        {
+          "source": "2D6C3",
+          "raw_area": 2.9653203730309676,
+          "inside_red_fraction": 1.0
+        }
+      ],
+      "sections": [
+        {
+          "section_index": 25,
+          "source": "2D6C3",
+          "area_m2": 2.9649990886801136,
+          "base_z_m": 3.0,
+          "floors": 1.0,
+          "gfa_estimate_m2": 2.9649990886801136,
+          "roof_type": "平屋顶",
+          "roof_material": "roof_flat",
+          "roof_rise_m": 0.24,
+          "roof_coverage_error": 0,
+          "floor_evidence_source": "原始DWG",
+          "floor_annotation_handle": "2DA06",
+          "floor_annotation_text": "1",
+          "floor_evidence_mapping": "逐分区直接对应建筑层数清单",
+          "cad_horizontal_area": 2.9653203730309676,
+          "cad_area_delta": -0.00032128435085398976
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "pid": 40481,
+      "cad_representative_source": "2D824",
+      "model_name": "建筑010｜2D824｜2层",
+      "original_cad_sources": [
+        "2D79D",
+        "2D824"
+      ],
+      "source_count": 2,
+      "roof_section_count": 2,
+      "floor_range": [
+        2.0,
+        2.0
+      ],
+      "max_floors": 2.0,
+      "height_base_m": 6.0,
+      "floor_area_partition_m2": {
+        "2": 15.007719148764691
+      },
+      "footprint_record_estimate_m2": 15.007719148764691,
+      "gfa_estimate_m2": 30.015438297529382,
+      "legacy_footprint_m2": 15.009,
+      "area_delta_new_minus_legacy_m2": -0.0012808512353092993,
+      "naive_max_floor_product_m2": 30.015438297529382,
+      "naive_overestimate_m2": 0.0,
+      "floor_evidence_class": "原始DWG",
+      "source_annotation_counts": {
+        "原始DWG": 2
+      },
+      "roof_type_section_counts": {
+        "平屋顶": 2
+      },
+      "windows": 10,
+      "doors": 1,
+      "shopfronts": 0,
+      "opening_floor_counts": {
+        "1": {
+          "门": 1,
+          "窗": 4
+        },
+        "2": {
+          "窗": 6
+        }
+      },
+      "cad_names": [],
+      "cad_addresses": [
+        "火瓦巷18号"
+      ],
+      "cad_xdata_raw": [
+        "未知,砖,2,火瓦巷18号,10,-99,未知,1"
+      ],
+      "historical_date": null,
+      "legal_protection_level": null,
+      "representative_annotation_inside_traced_red": true,
+      "representative_annotation_distance_to_red_pixels": 136.47618976787479,
+      "source_closed_polygon_area_fraction_inside_traced_red": 0.9999999999992663,
+      "red_scope_source_checks": [
+        {
+          "source": "2D824",
+          "raw_area": 11.85838799996554,
+          "inside_red_fraction": 0.9999999999994275
+        },
+        {
+          "source": "2D79D",
+          "raw_area": 3.1509821782838072,
+          "inside_red_fraction": 0.9999999999986597
+        }
+      ],
+      "sections": [
+        {
+          "section_index": 26,
+          "source": "2D824",
+          "area_m2": 11.85688154377568,
+          "base_z_m": 6.0,
+          "floors": 2.0,
+          "gfa_estimate_m2": 23.71376308755136,
+          "roof_type": "平屋顶",
+          "roof_material": "roof_flat",
+          "roof_rise_m": 0.24,
+          "roof_coverage_error": 0,
+          "floor_evidence_source": "原始DWG",
+          "floor_annotation_handle": "2DA07",
+          "floor_annotation_text": "2",
+          "floor_evidence_mapping": "逐分区直接对应建筑层数清单",
+          "cad_horizontal_area": 11.85838799996554,
+          "cad_area_delta": -0.001506456189860117
+        },
+        {
+          "section_index": 27,
+          "source": "2D79D",
+          "area_m2": 3.150837604989011,
+          "base_z_m": 6.0,
+          "floors": 2.0,
+          "gfa_estimate_m2": 6.301675209978022,
+          "roof_type": "平屋顶",
+          "roof_material": "roof_flat",
+          "roof_rise_m": 0.24,
+          "roof_coverage_error": 0,
+          "floor_evidence_source": "原始DWG",
+          "floor_annotation_handle": "2DA08",
+          "floor_annotation_text": "2",
+          "floor_evidence_mapping": "逐分区直接对应建筑层数清单",
+          "cad_horizontal_area": 3.1509821782838072,
+          "cad_area_delta": -0.00014457329479622416
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "pid": 40484,
+      "cad_representative_source": "2D767",
+      "model_name": "建筑013｜2D767｜1层",
+      "original_cad_sources": [
+        "2D627",
+        "2D767"
+      ],
+      "source_count": 2,
+      "roof_section_count": 2,
+      "floor_range": [
+        1.0,
+        1.0
+      ],
+      "max_floors": 1.0,
+      "height_base_m": 3.0,
+      "floor_area_partition_m2": {
+        "1": 14.916283872170874
+      },
+      "footprint_record_estimate_m2": 14.916283872170874,
+      "gfa_estimate_m2": 14.916283872170874,
+      "legacy_footprint_m2": 14.918,
+      "area_delta_new_minus_legacy_m2": -0.0017161278291251136,
+      "naive_max_floor_product_m2": 14.916283872170874,
+      "naive_overestimate_m2": 0.0,
+      "floor_evidence_class": "原图与推定混合",
+      "source_annotation_counts": {
+        "合理推定": 1,
+        "原始DWG": 1
+      },
+      "roof_type_section_counts": {
+        "平屋顶": 2
+      },
+      "windows": 3,
+      "doors": 1,
+      "shopfronts": 0,
+      "opening_floor_counts": {
+        "1": {
+          "门": 1,
+          "窗": 3
+        }
+      },
+      "cad_names": [],
+      "cad_addresses": [
+        "火瓦巷26号附3号"
+      ],
+      "cad_xdata_raw": [
+        "未知,砖,1,火瓦巷26号附3号,10,-99,未知,1",
+        "未知,砖,1,火瓦巷26号附3号,12,-99,未知,1"
+      ],
+      "historical_date": null,
+      "legal_protection_level": null,
+      "representative_annotation_inside_traced_red": true,
+      "representative_annotation_distance_to_red_pixels": 52.30556972713717,
+      "source_closed_polygon_area_fraction_inside_traced_red": 1.0000000000005942,
+      "red_scope_source_checks": [
+        {
+          "source": "2D767",
+          "raw_area": 11.417271867491655,
+          "inside_red_fraction": 1.0000000000007765
+        },
+        {
+          "source": "2D627",
+          "raw_area": 3.5013636500471903,
+          "inside_red_fraction": 0.9999999999999999
+        }
+      ],
+      "sections": [
+        {
+          "section_index": 28,
+          "source": "2D767",
+          "area_m2": 11.416336697967047,
+          "base_z_m": 3.0,
+          "floors": 1.0,
+          "gfa_estimate_m2": 11.416336697967047,
+          "roof_type": "平屋顶",
+          "roof_material": "roof_flat",
+          "roof_rise_m": 0.24,
+          "roof_coverage_error": 0,
+          "floor_evidence_source": "原始DWG",
+          "floor_annotation_handle": "2D9FE",
+          "floor_annotation_text": "1",
+          "floor_evidence_mapping": "逐分区直接对应建筑层数清单",
+          "cad_horizontal_area": 11.417271867491655,
+          "cad_area_delta": -0.0009351695246078151
+        },
+        {
+          "section_index": 29,
+          "source": "2D627",
+          "area_m2": 3.4999471742038266,
+          "base_z_m": 3.0,
+          "floors": 1.0,
+          "gfa_estimate_m2": 3.4999471742038266,
+          "roof_type": "平屋顶",
+          "roof_material": "roof_flat",
+          "roof_rise_m": 0.24,
+          "roof_coverage_error": 0,
+          "floor_evidence_source": "合理推定",
+          "floor_annotation_handle": "",
+          "floor_annotation_text": "",
+          "floor_evidence_mapping": "逐分区直接对应建筑层数清单",
+          "cad_horizontal_area": 3.5013636500471903,
+          "cad_area_delta": -0.0014164758433636848
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "pid": 40485,
+      "cad_representative_source": "2D797",
+      "model_name": "建筑014｜2D797｜1层",
+      "original_cad_sources": [
+        "2D797"
+      ],
+      "source_count": 1,
+      "roof_section_count": 1,
+      "floor_range": [
+        1.0,
+        1.0
+      ],
+      "max_floors": 1.0,
+      "height_base_m": 3.0,
+      "floor_area_partition_m2": {
+        "1": 3.523394743088283
+      },
+      "footprint_record_estimate_m2": 3.523394743088283,
+      "gfa_estimate_m2": 3.5233947430882835,
+      "legacy_footprint_m2": 3.524,
+      "area_delta_new_minus_legacy_m2": -0.0006052569117169782,
+      "naive_max_floor_product_m2": 3.523394743088283,
+      "naive_overestimate_m2": -4.440892098500626e-16,
+      "floor_evidence_class": "合理推定",
+      "source_annotation_counts": {
+        "合理推定": 1
+      },
+      "roof_type_section_counts": {
+        "平屋顶": 1
+      },
+      "windows": 2,
+      "doors": 1,
+      "shopfronts": 0,
+      "opening_floor_counts": {
+        "1": {
+          "门": 1,
+          "窗": 2
+        }
+      },
+      "cad_names": [],
+      "cad_addresses": [
+        "火瓦巷18号"
+      ],
+      "cad_xdata_raw": [
+        "未知,砖,1,火瓦巷18号,10,-99,未知,1"
+      ],
+      "historical_date": null,
+      "legal_protection_level": null,
+      "representative_annotation_inside_traced_red": true,
+      "representative_annotation_distance_to_red_pixels": 133.55206540256916,
+      "source_closed_polygon_area_fraction_inside_traced_red": 1.0000000000009621,
+      "red_scope_source_checks": [
+        {
+          "source": "2D797",
+          "raw_area": 3.5247332433996004,
+          "inside_red_fraction": 1.0000000000009621
+        }
+      ],
+      "sections": [
+        {
+          "section_index": 30,
+          "source": "2D797",
+          "area_m2": 3.523394743088283,
+          "base_z_m": 3.0,
+          "floors": 1.0,
+          "gfa_estimate_m2": 3.523394743088283,
+          "roof_type": "平屋顶",
+          "roof_material": "roof_flat",
+          "roof_rise_m": 0.24,
+          "roof_coverage_error": 0,
+          "floor_evidence_source": "合理推定",
+          "floor_annotation_handle": "",
+          "floor_annotation_text": "",
+          "floor_evidence_mapping": "逐分区直接对应建筑层数清单",
+          "cad_horizontal_area": 3.5247332433996004,
+          "cad_area_delta": -0.0013385003113173255
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "pid": 40496,
+      "cad_representative_source": "2D561",
+      "model_name": "建筑025｜2D561｜1层",
+      "original_cad_sources": [
+        "2D7BA",
+        "2D52B",
+        "2D56F",
+        "2D561"
+      ],
+      "source_count": 4,
+      "roof_section_count": 4,
+      "floor_range": [
+        1.0,
+        1.0
+      ],
+      "max_floors": 1.0,
+      "height_base_m": 3.0,
+      "floor_area_partition_m2": {
+        "1": 180.49779390408352
+      },
+      "footprint_record_estimate_m2": 180.49779390408352,
+      "gfa_estimate_m2": 180.49779390408352,
+      "legacy_footprint_m2": 180.507,
+      "area_delta_new_minus_legacy_m2": -0.009206095916482582,
+      "naive_max_floor_product_m2": 180.49779390408352,
+      "naive_overestimate_m2": 0.0,
+      "floor_evidence_class": "原图与推定混合",
+      "source_annotation_counts": {
+        "合理推定": 3,
+        "原始DWG": 1
+      },
+      "roof_type_section_counts": {
+        "双坡屋顶": 1,
+        "平屋顶": 3
+      },
+      "windows": 17,
+      "doors": 2,
+      "shopfronts": 0,
+      "opening_floor_counts": {
+        "1": {
+          "门": 2,
+          "窗": 17
+        }
+      },
+      "cad_names": [],
+      "cad_addresses": [
+        "火瓦巷16号"
+      ],
+      "cad_xdata_raw": [
+        "未知,砖,1,未知,10,-99,未知,1",
+        "未知,砖,1,火瓦巷16号,10,-99,未知,1",
+        "未知,砖,1,火瓦巷16号,12,-99,未知,1"
+      ],
+      "historical_date": null,
+      "legal_protection_level": null,
+      "representative_annotation_inside_traced_red": true,
+      "representative_annotation_distance_to_red_pixels": 101.9063227945848,
+      "source_closed_polygon_area_fraction_inside_traced_red": 0.9987942625206594,
+      "red_scope_source_checks": [
+        {
+          "source": "2D561",
+          "raw_area": 157.93489354921962,
+          "inside_red_fraction": 0.9986220171552559
+        },
+        {
+          "source": "2D56F",
+          "raw_area": 10.377572773890503,
+          "inside_red_fraction": 1.0
+        },
+        {
+          "source": "2D52B",
+          "raw_area": 7.421789894623133,
+          "inside_red_fraction": 0.9999999999998022
+        },
+        {
+          "source": "2D7BA",
+          "raw_area": 4.762392210690198,
+          "inside_red_fraction": 0.999999999998586
+        }
+      ],
+      "sections": [
+        {
+          "section_index": 31,
+          "source": "2D561",
+          "area_m2": 157.93920314727052,
+          "base_z_m": 3.0,
+          "floors": 1.0,
+          "gfa_estimate_m2": 157.93920314727052,
+          "roof_type": "双坡屋顶",
+          "roof_material": "roof_tile_light",
+          "roof_rise_m": 1.6548587967437305,
+          "roof_coverage_error": 3.5083047578154947e-14,
+          "floor_evidence_source": "原始DWG",
+          "floor_annotation_handle": "2D9D3",
+          "floor_annotation_text": "1",
+          "floor_evidence_mapping": "逐分区直接对应建筑层数清单",
+          "cad_horizontal_area": 157.93489354921962,
+          "cad_area_delta": 0.004309598050895147
+        },
+        {
+          "section_index": 32,
+          "source": "2D56F",
+          "area_m2": 10.376258627874929,
+          "base_z_m": 3.0,
+          "floors": 1.0,
+          "gfa_estimate_m2": 10.376258627874929,
+          "roof_type": "平屋顶",
+          "roof_material": "roof_flat",
+          "roof_rise_m": 0.24,
+          "roof_coverage_error": 0,
+          "floor_evidence_source": "合理推定",
+          "floor_annotation_handle": "",
+          "floor_annotation_text": "",
+          "floor_evidence_mapping": "逐分区直接对应建筑层数清单",
+          "cad_horizontal_area": 10.377572773890503,
+          "cad_area_delta": -0.0013141460155736695
+        },
+        {
+          "section_index": 33,
+          "source": "2D52B",
+          "area_m2": 7.421301832173372,
+          "base_z_m": 3.0,
+          "floors": 1.0,
+          "gfa_estimate_m2": 7.421301832173372,
+          "roof_type": "平屋顶",
+          "roof_material": "roof_flat",
+          "roof_rise_m": 0.24,
+          "roof_coverage_error": 0,
+          "floor_evidence_source": "合理推定",
+          "floor_annotation_handle": "",
+          "floor_annotation_text": "",
+          "floor_evidence_mapping": "逐分区直接对应建筑层数清单",
+          "cad_horizontal_area": 7.421789894623133,
+          "cad_area_delta": -0.00048806244976162816
+        },
+        {
+          "section_index": 34,
+          "source": "2D7BA",
+          "area_m2": 4.761030296764689,
+          "base_z_m": 3.0,
+          "floors": 1.0,
+          "gfa_estimate_m2": 4.761030296764689,
+          "roof_type": "平屋顶",
+          "roof_material": "roof_flat",
+          "roof_rise_m": 0.24,
+          "roof_coverage_error": 0,
+          "floor_evidence_source": "合理推定",
+          "floor_annotation_handle": "",
+          "floor_annotation_text": "",
+          "floor_evidence_mapping": "逐分区直接对应建筑层数清单",
+          "cad_horizontal_area": 4.762392210690198,
+          "cad_area_delta": -0.001361913925508773
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "pid": 40497,
+      "cad_representative_source": "2D654",
+      "model_name": "建筑026｜2D654｜1层",
+      "original_cad_sources": [
+        "2D64D",
+        "2D780",
+        "2CC9D",
+        "2D81D",
+        "2D65A",
+        "2D645",
+        "2D654"
+      ],
+      "source_count": 7,
+      "roof_section_count": 7,
+      "floor_range": [
+        1.0,
+        1.0
+      ],
+      "max_floors": 1.0,
+      "height_base_m": 3.0,
+      "floor_area_partition_m2": {
+        "1": 50.07682849397126
+      },
+      "footprint_record_estimate_m2": 50.07682849397126,
+      "gfa_estimate_m2": 50.07682849397126,
+      "legacy_footprint_m2": 50.085,
+      "area_delta_new_minus_legacy_m2": -0.008171506028737952,
+      "naive_max_floor_product_m2": 50.07682849397126,
+      "naive_overestimate_m2": 0.0,
+      "floor_evidence_class": "原始DWG",
+      "source_annotation_counts": {
+        "原始DWG": 7
+      },
+      "roof_type_section_counts": {
+        "双坡屋顶": 4,
+        "平屋顶": 3
+      },
+      "windows": 11,
+      "doors": 1,
+      "shopfronts": 0,
+      "opening_floor_counts": {
+        "1": {
+          "门": 1,
+          "窗": 11
+        }
+      },
+      "cad_names": [],
+      "cad_addresses": [
+        "火瓦巷24号"
+      ],
+      "cad_xdata_raw": [
+        "未知,砖,1,未知,10,-99,未知,1",
+        "未知,砖,1,火瓦巷24号,12,-99,未知,1"
+      ],
+      "historical_date": null,
+      "legal_protection_level": null,
+      "representative_annotation_inside_traced_red": true,
+      "representative_annotation_distance_to_red_pixels": 116.50837129128386,
+      "source_closed_polygon_area_fraction_inside_traced_red": 1.0000000000020386,
+      "red_scope_source_checks": [
+        {
+          "source": "2D654",
+          "raw_area": 11.459730589163357,
+          "inside_red_fraction": 1.0
+        },
+        {
+          "source": "2D645",
+          "raw_area": 7.847975509743973,
+          "inside_red_fraction": 0.9999999999999999
+        },
+        {
+          "source": "2D65A",
+          "raw_area": 7.445753802061232,
+          "inside_red_fraction": 0.9999999999999999
+        },
+        {
+          "source": "2D81D",
+          "raw_area": 7.433651759710843,
+          "inside_red_fraction": 1.000000000008349
+        },
+        {
+          "source": "2CC9D",
+          "raw_area": 5.615599847394653,
+          "inside_red_fraction": 0.9999999999952347
+        },
+        {
+          "source": "2D780",
+          "raw_area": 5.444690987199696,
+          "inside_red_fraction": 1.0000000000122686
+        },
+        {
+          "source": "2D64D",
+          "raw_area": 4.834041820894125,
+          "inside_red_fraction": 1.0000000000000002
+        }
+      ],
+      "sections": [
+        {
+          "section_index": 35,
+          "source": "2D654",
+          "area_m2": 11.459730589163357,
+          "base_z_m": 3.0,
+          "floors": 1.0,
+          "gfa_estimate_m2": 11.459730589163357,
+          "roof_type": "双坡屋顶",
+          "roof_material": "roof_metal",
+          "roof_rise_m": 0.5930973471550978,
+          "roof_coverage_error": 4.107825191113079e-15,
+          "floor_evidence_source": "原始DWG",
+          "floor_annotation_handle": "2D9F8",
+          "floor_annotation_text": "1",
+          "floor_evidence_mapping": "逐分区直接对应建筑层数清单",
+          "cad_horizontal_area": 11.459730589163357,
+          "cad_area_delta": 0.0
+        },
+        {
+          "section_index": 36,
+          "source": "2D645",
+          "area_m2": 7.847025239370116,
+          "base_z_m": 3.0,
+          "floors": 1.0,
+          "gfa_estimate_m2": 7.847025239370116,
+          "roof_type": "双坡屋顶",
+          "roof_material": "roof_metal",
+          "roof_rise_m": 0.5839086810679923,
+          "roof_coverage_error": 1.432187701766452e-14,
+          "floor_evidence_source": "原始DWG",
+          "floor_annotation_handle": "2D9F9",
+          "floor_annotation_text": "1",
+          "floor_evidence_mapping": "逐分区直接对应建筑层数清单",
+          "cad_horizontal_area": 7.847975509743973,
+          "cad_area_delta": -0.0009502703738570872
+        },
+        {
+          "section_index": 37,
+          "source": "2D65A",
+          "area_m2": 7.445725188958633,
+          "base_z_m": 3.0,
+          "floors": 1.0,
+          "gfa_estimate_m2": 7.445725188958633,
+          "roof_type": "双坡屋顶",
+          "roof_material": "roof_metal",
+          "roof_rise_m": 0.597412794921865,
+          "roof_coverage_error": 7.577272143066693e-15,
+          "floor_evidence_source": "原始DWG",
+          "floor_annotation_handle": "2D9F7",
+          "floor_annotation_text": "1",
+          "floor_evidence_mapping": "逐分区直接对应建筑层数清单",
+          "cad_horizontal_area": 7.445753802061232,
+          "cad_area_delta": -2.8613102599273077e-05
+        },
+        {
+          "section_index": 38,
+          "source": "2D81D",
+          "area_m2": 7.432635173187213,
+          "base_z_m": 3.0,
+          "floors": 1.0,
+          "gfa_estimate_m2": 7.432635173187213,
+          "roof_type": "双坡屋顶",
+          "roof_material": "roof_metal",
+          "roof_rise_m": 0.6094213067176151,
+          "roof_coverage_error": 1.354472090042691e-14,
+          "floor_evidence_source": "原始DWG",
+          "floor_annotation_handle": "2D9F5",
+          "floor_annotation_text": "1",
+          "floor_evidence_mapping": "逐分区直接对应建筑层数清单",
+          "cad_horizontal_area": 7.433651759710843,
+          "cad_area_delta": -0.0010165865236295701
+        },
+        {
+          "section_index": 39,
+          "source": "2CC9D",
+          "area_m2": 5.614057380338398,
+          "base_z_m": 3.0,
+          "floors": 1.0,
+          "gfa_estimate_m2": 5.614057380338398,
+          "roof_type": "平屋顶",
+          "roof_material": "roof_flat",
+          "roof_rise_m": 0.24,
+          "roof_coverage_error": 0,
+          "floor_evidence_source": "原始DWG",
+          "floor_annotation_handle": "2D9F5",
+          "floor_annotation_text": "1",
+          "floor_evidence_mapping": "逐分区直接对应建筑层数清单",
+          "cad_horizontal_area": 5.615599847394653,
+          "cad_area_delta": -0.001542467056254715
+        },
+        {
+          "section_index": 40,
+          "source": "2D780",
+          "area_m2": 5.443769143211647,
+          "base_z_m": 3.0,
+          "floors": 1.0,
+          "gfa_estimate_m2": 5.443769143211647,
+          "roof_type": "平屋顶",
+          "roof_material": "roof_flat",
+          "roof_rise_m": 0.24,
+          "roof_coverage_error": 0,
+          "floor_evidence_source": "原始DWG",
+          "floor_annotation_handle": "2D9F6",
+          "floor_annotation_text": "1",
+          "floor_evidence_mapping": "逐分区直接对应建筑层数清单",
+          "cad_horizontal_area": 5.444690987199696,
+          "cad_area_delta": -0.0009218439880491758
+        },
+        {
+          "section_index": 41,
+          "source": "2D64D",
+          "area_m2": 4.833885779741898,
+          "base_z_m": 3.0,
+          "floors": 1.0,
+          "gfa_estimate_m2": 4.833885779741898,
+          "roof_type": "平屋顶",
+          "roof_material": "roof_flat",
+          "roof_rise_m": 0.24,
+          "roof_coverage_error": 0,
+          "floor_evidence_source": "原始DWG",
+          "floor_annotation_handle": "2D9F6",
+          "floor_annotation_text": "1",
+          "floor_evidence_mapping": "逐分区直接对应建筑层数清单",
+          "cad_horizontal_area": 4.834041820894125,
+          "cad_area_delta": -0.00015604115222700443
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "pid": 40498,
+      "cad_representative_source": "2D578",
+      "model_name": "建筑027｜2D578｜1层",
+      "original_cad_sources": [
+        "2D761",
+        "2D578"
+      ],
+      "source_count": 2,
+      "roof_section_count": 2,
+      "floor_range": [
+        1.0,
+        1.0
+      ],
+      "max_floors": 1.0,
+      "height_base_m": 3.0,
+      "floor_area_partition_m2": {
+        "1": 12.194756596691299
+      },
+      "footprint_record_estimate_m2": 12.194756596691299,
+      "gfa_estimate_m2": 12.194756596691299,
+      "legacy_footprint_m2": 12.197,
+      "area_delta_new_minus_legacy_m2": -0.002243403308700209,
+      "naive_max_floor_product_m2": 12.194756596691299,
+      "naive_overestimate_m2": 0.0,
+      "floor_evidence_class": "原始DWG",
+      "source_annotation_counts": {
+        "原始DWG": 2
+      },
+      "roof_type_section_counts": {
+        "平屋顶": 2
+      },
+      "windows": 5,
+      "doors": 1,
+      "shopfronts": 0,
+      "opening_floor_counts": {
+        "1": {
+          "门": 1,
+          "窗": 5
+        }
+      },
+      "cad_names": [],
+      "cad_addresses": [
+        "火瓦巷18号"
+      ],
+      "cad_xdata_raw": [
+        "未知,砖,1,火瓦巷18号,12,-99,未知,1"
+      ],
+      "historical_date": null,
+      "legal_protection_level": null,
+      "representative_annotation_inside_traced_red": true,
+      "representative_annotation_distance_to_red_pixels": 59.36443496459227,
+      "source_closed_polygon_area_fraction_inside_traced_red": 1.0000000000022167,
+      "red_scope_source_checks": [
+        {
+          "source": "2D578",
+          "raw_area": 7.361699053773446,
+          "inside_red_fraction": 1.0000000000027305
+        },
+        {
+          "source": "2D761",
+          "raw_area": 4.834621527074619,
+          "inside_red_fraction": 1.000000000001434
+        }
+      ],
+      "sections": [
+        {
+          "section_index": 42,
+          "source": "2D578",
+          "area_m2": 7.360562887665464,
+          "base_z_m": 3.0,
+          "floors": 1.0,
+          "gfa_estimate_m2": 7.360562887665464,
+          "roof_type": "平屋顶",
+          "roof_material": "roof_flat",
+          "roof_rise_m": 0.24,
+          "roof_coverage_error": 0,
+          "floor_evidence_source": "原始DWG",
+          "floor_annotation_handle": "2D9DD",
+          "floor_annotation_text": "1",
+          "floor_evidence_mapping": "逐分区直接对应建筑层数清单",
+          "cad_horizontal_area": 7.361699053773446,
+          "cad_area_delta": -0.0011361661079822838
+        },
+        {
+          "section_index": 43,
+          "source": "2D761",
+          "area_m2": 4.834193709025836,
+          "base_z_m": 3.0,
+          "floors": 1.0,
+          "gfa_estimate_m2": 4.834193709025836,
+          "roof_type": "平屋顶",
+          "roof_material": "roof_flat",
+          "roof_rise_m": 0.24,
+          "roof_coverage_error": 0,
+          "floor_evidence_source": "原始DWG",
+          "floor_annotation_handle": "2D9DE",
+          "floor_annotation_text": "1",
+          "floor_evidence_mapping": "逐分区直接对应建筑层数清单",
+          "cad_horizontal_area": 4.834621527074619,
+          "cad_area_delta": -0.0004278180487826688
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "pid": 40500,
+      "cad_representative_source": "2D5F1",
+      "model_name": "建筑029｜2D5F1｜1层",
+      "original_cad_sources": [
+        "2D598",
+        "2D75A",
+        "2D58E",
+        "2D754",
+        "2D5F1"
+      ],
+      "source_count": 5,
+      "roof_section_count": 5,
+      "floor_range": [
+        1.0,
+        1.0
+      ],
+      "max_floors": 1.0,
+      "height_base_m": 3.0,
+      "floor_area_partition_m2": {
+        "1": 104.0690099898793
+      },
+      "footprint_record_estimate_m2": 104.0690099898793,
+      "gfa_estimate_m2": 104.0690099898793,
+      "legacy_footprint_m2": 104.075,
+      "area_delta_new_minus_legacy_m2": -0.005990010120697775,
+      "naive_max_floor_product_m2": 104.0690099898793,
+      "naive_overestimate_m2": 0.0,
+      "floor_evidence_class": "原始DWG",
+      "source_annotation_counts": {
+        "原始DWG": 5
+      },
+      "roof_type_section_counts": {
+        "双坡屋顶": 4,
+        "平屋顶": 1
+      },
+      "windows": 20,
+      "doors": 1,
+      "shopfronts": 0,
+      "opening_floor_counts": {
+        "1": {
+          "门": 1,
+          "窗": 20
+        }
+      },
+      "cad_names": [],
+      "cad_addresses": [
+        "火瓦巷18号"
+      ],
+      "cad_xdata_raw": [
+        "未知,砖,1,火瓦巷18号,12,-99,未知,1"
+      ],
+      "historical_date": null,
+      "legal_protection_level": null,
+      "representative_annotation_inside_traced_red": true,
+      "representative_annotation_distance_to_red_pixels": 35.92165847985132,
+      "source_closed_polygon_area_fraction_inside_traced_red": 0.9915877301256931,
+      "red_scope_source_checks": [
+        {
+          "source": "2D5F1",
+          "raw_area": 38.932468403023776,
+          "inside_red_fraction": 0.9775127074554456
+        },
+        {
+          "source": "2D754",
+          "raw_area": 26.535690613305444,
+          "inside_red_fraction": 0.9999999999985549
+        },
+        {
+          "source": "2D58E",
+          "raw_area": 18.288561474540543,
+          "inside_red_fraction": 1.000000000007059
+        },
+        {
+          "source": "2D75A",
+          "raw_area": 15.227570999919271,
+          "inside_red_fraction": 1.0000000000060818
+        },
+        {
+          "source": "2D598",
+          "raw_area": 5.088190645026543,
+          "inside_red_fraction": 1.0000000000121054
+        }
+      ],
+      "sections": [
+        {
+          "section_index": 44,
+          "source": "2D5F1",
+          "area_m2": 38.93188465664255,
+          "base_z_m": 3.0,
+          "floors": 1.0,
+          "gfa_estimate_m2": 38.93188465664255,
+          "roof_type": "双坡屋顶",
+          "roof_material": "roof_tile_dark",
+          "roof_rise_m": 1.244202012466145,
+          "roof_coverage_error": 5.084821452783217e-14,
+          "floor_evidence_source": "原始DWG",
+          "floor_annotation_handle": "2D9E6",
+          "floor_annotation_text": "1",
+          "floor_evidence_mapping": "逐分区直接对应建筑层数清单",
+          "cad_horizontal_area": 38.932468403023776,
+          "cad_area_delta": -0.0005837463812241594
+        },
+        {
+          "section_index": 45,
+          "source": "2D754",
+          "area_m2": 26.534851294443687,
+          "base_z_m": 3.0,
+          "floors": 1.0,
+          "gfa_estimate_m2": 26.534851294443687,
+          "roof_type": "双坡屋顶",
+          "roof_material": "roof_tile_dark",
+          "roof_rise_m": 0.9395975412995772,
+          "roof_coverage_error": 3.785860513971784e-14,
+          "floor_evidence_source": "原始DWG",
+          "floor_annotation_handle": "2D9E8",
+          "floor_annotation_text": "1",
+          "floor_evidence_mapping": "逐分区直接对应建筑层数清单",
+          "cad_horizontal_area": 26.535690613305444,
+          "cad_area_delta": -0.0008393188617574765
+        },
+        {
+          "section_index": 46,
+          "source": "2D58E",
+          "area_m2": 18.288076416241857,
+          "base_z_m": 3.0,
+          "floors": 1.0,
+          "gfa_estimate_m2": 18.288076416241857,
+          "roof_type": "双坡屋顶",
+          "roof_material": "roof_tile_red",
+          "roof_rise_m": 0.7365708583824491,
+          "roof_coverage_error": 2.373101715136272e-15,
+          "floor_evidence_source": "原始DWG",
+          "floor_annotation_handle": "2D9E4",
+          "floor_annotation_text": "1",
+          "floor_evidence_mapping": "逐分区直接对应建筑层数清单",
+          "cad_horizontal_area": 18.288561474540543,
+          "cad_area_delta": -0.00048505829868616956
+        },
+        {
+          "section_index": 47,
+          "source": "2D75A",
+          "area_m2": 15.226413078169188,
+          "base_z_m": 3.0,
+          "floors": 1.0,
+          "gfa_estimate_m2": 15.226413078169188,
+          "roof_type": "双坡屋顶",
+          "roof_material": "roof_tile_red",
+          "roof_rise_m": 0.7390236103644674,
+          "roof_coverage_error": 6.6058269965196814e-15,
+          "floor_evidence_source": "原始DWG",
+          "floor_annotation_handle": "2D9E7",
+          "floor_annotation_text": "1",
+          "floor_evidence_mapping": "逐分区直接对应建筑层数清单",
+          "cad_horizontal_area": 15.227570999919271,
+          "cad_area_delta": -0.001157921750083446
+        },
+        {
+          "section_index": 48,
+          "source": "2D598",
+          "area_m2": 5.0877845443820195,
+          "base_z_m": 3.0,
+          "floors": 1.0,
+          "gfa_estimate_m2": 5.0877845443820195,
+          "roof_type": "平屋顶",
+          "roof_material": "roof_flat",
+          "roof_rise_m": 0.24,
+          "roof_coverage_error": 0,
+          "floor_evidence_source": "原始DWG",
+          "floor_annotation_handle": "2D9E5",
+          "floor_annotation_text": "1",
+          "floor_evidence_mapping": "逐分区直接对应建筑层数清单",
+          "cad_horizontal_area": 5.088190645026543,
+          "cad_area_delta": -0.0004061006445237325
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "pid": 40503,
+      "cad_representative_source": "2D748",
+      "model_name": "建筑032｜2D748｜1层",
+      "original_cad_sources": [
+        "2D73B",
+        "2D72F",
+        "2D741",
+        "2D735",
+        "2D748"
+      ],
+      "source_count": 5,
+      "roof_section_count": 5,
+      "floor_range": [
+        1.0,
+        1.0
+      ],
+      "max_floors": 1.0,
+      "height_base_m": 3.0,
+      "floor_area_partition_m2": {
+        "1": 122.17927982986963
+      },
+      "footprint_record_estimate_m2": 122.17927982986963,
+      "gfa_estimate_m2": 122.17927982986963,
+      "legacy_footprint_m2": 122.189,
+      "area_delta_new_minus_legacy_m2": -0.009720170130364636,
+      "naive_max_floor_product_m2": 122.17927982986963,
+      "naive_overestimate_m2": 0.0,
+      "floor_evidence_class": "原图与推定混合",
+      "source_annotation_counts": {
+        "合理推定": 3,
+        "原始DWG": 2
+      },
+      "roof_type_section_counts": {
+        "双坡屋顶": 4,
+        "平屋顶": 1
+      },
+      "windows": 16,
+      "doors": 1,
+      "shopfronts": 0,
+      "opening_floor_counts": {
+        "1": {
+          "门": 1,
+          "窗": 16
+        }
+      },
+      "cad_names": [],
+      "cad_addresses": [],
+      "cad_xdata_raw": [
+        "未知,砖,1,未知,10,-99,未知,1"
+      ],
+      "historical_date": null,
+      "legal_protection_level": null,
+      "representative_annotation_inside_traced_red": true,
+      "representative_annotation_distance_to_red_pixels": 81.98114832384361,
+      "source_closed_polygon_area_fraction_inside_traced_red": 1.0000000000000455,
+      "red_scope_source_checks": [
+        {
+          "source": "2D748",
+          "raw_area": 43.71454938921164,
+          "inside_red_fraction": 0.9999999999978133
+        },
+        {
+          "source": "2D735",
+          "raw_area": 33.670424585166785,
+          "inside_red_fraction": 0.9999999999983483
+        },
+        {
+          "source": "2D741",
+          "raw_area": 23.936341575661544,
+          "inside_red_fraction": 1.0000000000072382
+        },
+        {
+          "source": "2D72F",
+          "raw_area": 15.434712720593058,
+          "inside_red_fraction": 0.9999999999987002
+        },
+        {
+          "source": "2D73B",
+          "raw_area": 5.429206441902089,
+          "inside_red_fraction": 1.0000000000006566
+        }
+      ],
+      "sections": [
+        {
+          "section_index": 49,
+          "source": "2D748",
+          "area_m2": 43.713649402582995,
+          "base_z_m": 3.0,
+          "floors": 1.0,
+          "gfa_estimate_m2": 43.713649402582995,
+          "roof_type": "双坡屋顶",
+          "roof_material": "roof_tile_dark",
+          "roof_rise_m": 1.3720122820525624,
+          "roof_coverage_error": 6.306066779870889e-14,
+          "floor_evidence_source": "原始DWG",
+          "floor_annotation_handle": "2D91E",
+          "floor_annotation_text": "1",
+          "floor_evidence_mapping": "逐分区直接对应建筑层数清单",
+          "cad_horizontal_area": 43.71454938921164,
+          "cad_area_delta": -0.0008999866286458769
+        },
+        {
+          "section_index": 50,
+          "source": "2D735",
+          "area_m2": 33.669884861354575,
+          "base_z_m": 3.0,
+          "floors": 1.0,
+          "gfa_estimate_m2": 33.669884861354575,
+          "roof_type": "双坡屋顶",
+          "roof_material": "roof_tile_dark",
+          "roof_rise_m": 1.3509653882441723,
+          "roof_coverage_error": 2.708944180085382e-14,
+          "floor_evidence_source": "原始DWG",
+          "floor_annotation_handle": "2D91D",
+          "floor_annotation_text": "1",
+          "floor_evidence_mapping": "逐分区直接对应建筑层数清单",
+          "cad_horizontal_area": 33.670424585166785,
+          "cad_area_delta": -0.0005397238122100134
+        },
+        {
+          "section_index": 51,
+          "source": "2D741",
+          "area_m2": 23.93422623873687,
+          "base_z_m": 3.0,
+          "floors": 1.0,
+          "gfa_estimate_m2": 23.93422623873687,
+          "roof_type": "双坡屋顶",
+          "roof_material": "roof_tile_red",
+          "roof_rise_m": 1.1349424157378678,
+          "roof_coverage_error": 2.398081733190338e-14,
+          "floor_evidence_source": "合理推定",
+          "floor_annotation_handle": "",
+          "floor_annotation_text": "",
+          "floor_evidence_mapping": "逐分区直接对应建筑层数清单",
+          "cad_horizontal_area": 23.936341575661544,
+          "cad_area_delta": -0.0021153369246746934
+        },
+        {
+          "section_index": 52,
+          "source": "2D72F",
+          "area_m2": 15.433895946786084,
+          "base_z_m": 3.0,
+          "floors": 1.0,
+          "gfa_estimate_m2": 15.433895946786084,
+          "roof_type": "双坡屋顶",
+          "roof_material": "roof_tile_light",
+          "roof_rise_m": 0.7580150468942213,
+          "roof_coverage_error": 9.103828801926284e-15,
+          "floor_evidence_source": "合理推定",
+          "floor_annotation_handle": "",
+          "floor_annotation_text": "",
+          "floor_evidence_mapping": "逐分区直接对应建筑层数清单",
+          "cad_horizontal_area": 15.434712720593058,
+          "cad_area_delta": -0.0008167738069744246
+        },
+        {
+          "section_index": 53,
+          "source": "2D73B",
+          "area_m2": 5.427623380409106,
+          "base_z_m": 3.0,
+          "floors": 1.0,
+          "gfa_estimate_m2": 5.427623380409106,
+          "roof_type": "平屋顶",
+          "roof_material": "roof_flat",
+          "roof_rise_m": 0.24,
+          "roof_coverage_error": 0,
+          "floor_evidence_source": "合理推定",
+          "floor_annotation_handle": "",
+          "floor_annotation_text": "",
+          "floor_evidence_mapping": "逐分区直接对应建筑层数清单",
+          "cad_horizontal_area": 5.429206441902089,
+          "cad_area_delta": -0.001583061492983262
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "pid": 40505,
+      "cad_representative_source": "2D787",
+      "model_name": "建筑034｜2D787｜1层",
+      "original_cad_sources": [
+        "2D787"
+      ],
+      "source_count": 1,
+      "roof_section_count": 1,
+      "floor_range": [
+        1.0,
+        1.0
+      ],
+      "max_floors": 1.0,
+      "height_base_m": 3.0,
+      "floor_area_partition_m2": {
+        "1": 5.989553794797404
+      },
+      "footprint_record_estimate_m2": 5.989553794797404,
+      "gfa_estimate_m2": 5.989553794797405,
+      "legacy_footprint_m2": 5.99,
+      "area_delta_new_minus_legacy_m2": -0.00044620520259641694,
+      "naive_max_floor_product_m2": 5.989553794797404,
+      "naive_overestimate_m2": -8.881784197001252e-16,
+      "floor_evidence_class": "合理推定",
+      "source_annotation_counts": {
+        "合理推定": 1
+      },
+      "roof_type_section_counts": {
+        "平屋顶": 1
+      },
+      "windows": 2,
+      "doors": 1,
+      "shopfronts": 0,
+      "opening_floor_counts": {
+        "1": {
+          "门": 1,
+          "窗": 2
+        }
+      },
+      "cad_names": [],
+      "cad_addresses": [
+        "火瓦巷26号附3号"
+      ],
+      "cad_xdata_raw": [
+        "未知,砖,1,火瓦巷26号附3号,10,-99,未知,1"
+      ],
+      "historical_date": null,
+      "legal_protection_level": null,
+      "representative_annotation_inside_traced_red": true,
+      "representative_annotation_distance_to_red_pixels": 137.12500794565165,
+      "source_closed_polygon_area_fraction_inside_traced_red": 1.0,
+      "red_scope_source_checks": [
+        {
+          "source": "2D787",
+          "raw_area": 5.9907920060826925,
+          "inside_red_fraction": 1.0
+        }
+      ],
+      "sections": [
+        {
+          "section_index": 54,
+          "source": "2D787",
+          "area_m2": 5.989553794797404,
+          "base_z_m": 3.0,
+          "floors": 1.0,
+          "gfa_estimate_m2": 5.989553794797404,
+          "roof_type": "平屋顶",
+          "roof_material": "roof_flat",
+          "roof_rise_m": 0.24,
+          "roof_coverage_error": 0,
+          "floor_evidence_source": "合理推定",
+          "floor_annotation_handle": "",
+          "floor_annotation_text": "",
+          "floor_evidence_mapping": "逐分区直接对应建筑层数清单",
+          "cad_horizontal_area": 5.9907920060826925,
+          "cad_area_delta": -0.0012382112852886706
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "pid": 40507,
+      "cad_representative_source": "2D68F",
+      "model_name": "建筑036｜2D68F｜1层",
+      "original_cad_sources": [
+        "2D68F"
+      ],
+      "source_count": 1,
+      "roof_section_count": 1,
+      "floor_range": [
+        1.0,
+        1.0
+      ],
+      "max_floors": 1.0,
+      "height_base_m": 3.0,
+      "floor_area_partition_m2": {
+        "1": 6.372680119407721
+      },
+      "footprint_record_estimate_m2": 6.372680119407721,
+      "gfa_estimate_m2": 6.372680119407721,
+      "legacy_footprint_m2": 6.374,
+      "area_delta_new_minus_legacy_m2": -0.0013198805922787216,
+      "naive_max_floor_product_m2": 6.372680119407721,
+      "naive_overestimate_m2": 0.0,
+      "floor_evidence_class": "原始DWG",
+      "source_annotation_counts": {
+        "原始DWG": 1
+      },
+      "roof_type_section_counts": {
+        "平屋顶": 1
+      },
+      "windows": 2,
+      "doors": 1,
+      "shopfronts": 0,
+      "opening_floor_counts": {
+        "1": {
+          "门": 1,
+          "窗": 2
+        }
+      },
+      "cad_names": [],
+      "cad_addresses": [
+        "火瓦巷22号-3号"
+      ],
+      "cad_xdata_raw": [
+        "未知,砖,1,火瓦巷22号-3号,12,-99,未知,1"
+      ],
+      "historical_date": null,
+      "legal_protection_level": null,
+      "representative_annotation_inside_traced_red": true,
+      "representative_annotation_distance_to_red_pixels": 71.3890190683415,
+      "source_closed_polygon_area_fraction_inside_traced_red": 0.9999999999994471,
+      "red_scope_source_checks": [
+        {
+          "source": "2D68F",
+          "raw_area": 6.374363757458707,
+          "inside_red_fraction": 0.9999999999994471
+        }
+      ],
+      "sections": [
+        {
+          "section_index": 55,
+          "source": "2D68F",
+          "area_m2": 6.372680119407721,
+          "base_z_m": 3.0,
+          "floors": 1.0,
+          "gfa_estimate_m2": 6.372680119407721,
+          "roof_type": "平屋顶",
+          "roof_material": "roof_flat",
+          "roof_rise_m": 0.24,
+          "roof_coverage_error": 0,
+          "floor_evidence_source": "原始DWG",
+          "floor_annotation_handle": "2D9EC",
+          "floor_annotation_text": "1",
+          "floor_evidence_mapping": "逐分区直接对应建筑层数清单",
+          "cad_horizontal_area": 6.374363757458707,
+          "cad_area_delta": -0.001683638050986147
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "pid": 40509,
+      "cad_representative_source": "2D681",
+      "model_name": "建筑038｜2D681｜1层",
+      "original_cad_sources": [
+        "2D681"
+      ],
+      "source_count": 1,
+      "roof_section_count": 1,
+      "floor_range": [
+        1.0,
+        1.0
+      ],
+      "max_floors": 1.0,
+      "height_base_m": 3.0,
+      "floor_area_partition_m2": {
+        "1": 6.562065454721094
+      },
+      "footprint_record_estimate_m2": 6.562065454721094,
+      "gfa_estimate_m2": 6.562065454721094,
+      "legacy_footprint_m2": 6.564,
+      "area_delta_new_minus_legacy_m2": -0.001934545278905908,
+      "naive_max_floor_product_m2": 6.562065454721094,
+      "naive_overestimate_m2": 0.0,
+      "floor_evidence_class": "原始DWG",
+      "source_annotation_counts": {
+        "原始DWG": 1
+      },
+      "roof_type_section_counts": {
+        "平屋顶": 1
+      },
+      "windows": 2,
+      "doors": 1,
+      "shopfronts": 0,
+      "opening_floor_counts": {
+        "1": {
+          "门": 1,
+          "窗": 2
+        }
+      },
+      "cad_names": [],
+      "cad_addresses": [
+        "火瓦巷22号-3号"
+      ],
+      "cad_xdata_raw": [
+        "未知,砖,1,火瓦巷22号-3号,12,-99,未知,1"
+      ],
+      "historical_date": null,
+      "legal_protection_level": null,
+      "representative_annotation_inside_traced_red": true,
+      "representative_annotation_distance_to_red_pixels": 187.45049601980824,
+      "source_closed_polygon_area_fraction_inside_traced_red": 0.9999999999999999,
+      "red_scope_source_checks": [
+        {
+          "source": "2D681",
+          "raw_area": 6.563260710434902,
+          "inside_red_fraction": 0.9999999999999999
+        }
+      ],
+      "sections": [
+        {
+          "section_index": 56,
+          "source": "2D681",
+          "area_m2": 6.562065454721094,
+          "base_z_m": 3.0,
+          "floors": 1.0,
+          "gfa_estimate_m2": 6.562065454721094,
+          "roof_type": "平屋顶",
+          "roof_material": "roof_flat",
+          "roof_rise_m": 0.24,
+          "roof_coverage_error": 0,
+          "floor_evidence_source": "原始DWG",
+          "floor_annotation_handle": "2D9EF",
+          "floor_annotation_text": "1",
+          "floor_evidence_mapping": "逐分区直接对应建筑层数清单",
+          "cad_horizontal_area": 6.563260710434902,
+          "cad_area_delta": -0.0011952557138075193
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "pid": 40515,
+      "cad_representative_source": "2D62F",
+      "model_name": "建筑044｜2D62F｜1层",
+      "original_cad_sources": [
+        "2D636",
+        "2D62F"
+      ],
+      "source_count": 2,
+      "roof_section_count": 2,
+      "floor_range": [
+        1.0,
+        1.0
+      ],
+      "max_floors": 1.0,
+      "height_base_m": 3.0,
+      "floor_area_partition_m2": {
+        "1": 28.839279157042636
+      },
+      "footprint_record_estimate_m2": 28.839279157042636,
+      "gfa_estimate_m2": 28.839279157042636,
+      "legacy_footprint_m2": 28.843,
+      "area_delta_new_minus_legacy_m2": -0.003720842957363857,
+      "naive_max_floor_product_m2": 28.839279157042636,
+      "naive_overestimate_m2": 0.0,
+      "floor_evidence_class": "原始DWG",
+      "source_annotation_counts": {
+        "原始DWG": 2
+      },
+      "roof_type_section_counts": {
+        "双坡屋顶": 1,
+        "平屋顶": 1
+      },
+      "windows": 5,
+      "doors": 1,
+      "shopfronts": 0,
+      "opening_floor_counts": {
+        "1": {
+          "门": 1,
+          "窗": 5
+        }
+      },
+      "cad_names": [],
+      "cad_addresses": [
+        "火瓦巷24号"
+      ],
+      "cad_xdata_raw": [
+        "未知,砖,1,火瓦巷24号,12,-99,未知,1"
+      ],
+      "historical_date": null,
+      "legal_protection_level": null,
+      "representative_annotation_inside_traced_red": true,
+      "representative_annotation_distance_to_red_pixels": 53.40551651670827,
+      "source_closed_polygon_area_fraction_inside_traced_red": 1.0000000000003226,
+      "red_scope_source_checks": [
+        {
+          "source": "2D62F",
+          "raw_area": 21.63280241812635,
+          "inside_red_fraction": 1.00000000000043
+        },
+        {
+          "source": "2D636",
+          "raw_area": 7.208652931719687,
+          "inside_red_fraction": 1.0
+        }
+      ],
+      "sections": [
+        {
+          "section_index": 57,
+          "source": "2D62F",
+          "area_m2": 21.63260392539192,
+          "base_z_m": 3.0,
+          "floors": 1.0,
+          "gfa_estimate_m2": 21.63260392539192,
+          "roof_type": "双坡屋顶",
+          "roof_material": "roof_tile_light",
+          "roof_rise_m": 0.9924419297502789,
+          "roof_coverage_error": 4.9404924595819466e-14,
+          "floor_evidence_source": "原始DWG",
+          "floor_annotation_handle": "2D9FC",
+          "floor_annotation_text": "1",
+          "floor_evidence_mapping": "逐分区直接对应建筑层数清单",
+          "cad_horizontal_area": 21.63280241812635,
+          "cad_area_delta": -0.00019849273443028892
+        },
+        {
+          "section_index": 58,
+          "source": "2D636",
+          "area_m2": 7.206675231650717,
+          "base_z_m": 3.0,
+          "floors": 1.0,
+          "gfa_estimate_m2": 7.206675231650717,
+          "roof_type": "平屋顶",
+          "roof_material": "roof_flat",
+          "roof_rise_m": 0.24,
+          "roof_coverage_error": 0,
+          "floor_evidence_source": "原始DWG",
+          "floor_annotation_handle": "2D9FB",
+          "floor_annotation_text": "1",
+          "floor_evidence_mapping": "逐分区直接对应建筑层数清单",
+          "cad_horizontal_area": 7.208652931719687,
+          "cad_area_delta": -0.001977700068970023
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "pid": 40519,
+      "cad_representative_source": "2D7A9",
+      "model_name": "建筑048｜2D7A9｜1层",
+      "original_cad_sources": [
+        "2D7A3",
+        "2D689",
+        "2D7A9"
+      ],
+      "source_count": 3,
+      "roof_section_count": 3,
+      "floor_range": [
+        1.0,
+        1.0
+      ],
+      "max_floors": 1.0,
+      "height_base_m": 3.0,
+      "floor_area_partition_m2": {
+        "1": 35.6484317826872
+      },
+      "footprint_record_estimate_m2": 35.6484317826872,
+      "gfa_estimate_m2": 35.6484317826872,
+      "legacy_footprint_m2": 35.651,
+      "area_delta_new_minus_legacy_m2": -0.002568217312806098,
+      "naive_max_floor_product_m2": 35.6484317826872,
+      "naive_overestimate_m2": 0.0,
+      "floor_evidence_class": "原图与推定混合",
+      "source_annotation_counts": {
+        "合理推定": 1,
+        "原始DWG": 2
+      },
+      "roof_type_section_counts": {
+        "双坡屋顶": 1,
+        "平屋顶": 2
+      },
+      "windows": 6,
+      "doors": 1,
+      "shopfronts": 0,
+      "opening_floor_counts": {
+        "1": {
+          "门": 1,
+          "窗": 6
+        }
+      },
+      "cad_names": [],
+      "cad_addresses": [
+        "火瓦巷22号-3号",
+        "火瓦巷22号-5号"
+      ],
+      "cad_xdata_raw": [
+        "未知,砖,1,火瓦巷22号-3号,10,-99,未知,1",
+        "未知,砖,1,火瓦巷22号-5号,12,-99,未知,1"
+      ],
+      "historical_date": null,
+      "legal_protection_level": null,
+      "representative_annotation_inside_traced_red": true,
+      "representative_annotation_distance_to_red_pixels": 135.03422062024734,
+      "source_closed_polygon_area_fraction_inside_traced_red": 0.9999999999978127,
+      "red_scope_source_checks": [
+        {
+          "source": "2D7A9",
+          "raw_area": 18.090578152481335,
+          "inside_red_fraction": 0.9999999999962341
+        },
+        {
+          "source": "2D689",
+          "raw_area": 9.771154785637652,
+          "inside_red_fraction": 0.9999999999989907
+        },
+        {
+          "source": "2D7A3",
+          "raw_area": 7.794235478302572,
+          "inside_red_fraction": 1.0
+        }
+      ],
+      "sections": [
+        {
+          "section_index": 59,
+          "source": "2D7A9",
+          "area_m2": 18.086896344393754,
+          "base_z_m": 3.0,
+          "floors": 1.0,
+          "gfa_estimate_m2": 18.086896344393754,
+          "roof_type": "双坡屋顶",
+          "roof_material": "roof_tile_light",
+          "roof_rise_m": 0.8404164142428723,
+          "roof_coverage_error": 1.454392162258955e-14,
+          "floor_evidence_source": "原始DWG",
+          "floor_annotation_handle": "2D9ED",
+          "floor_annotation_text": "1",
+          "floor_evidence_mapping": "逐分区直接对应建筑层数清单",
+          "cad_horizontal_area": 18.090578152481335,
+          "cad_area_delta": -0.0036818080875811177
+        },
+        {
+          "section_index": 60,
+          "source": "2D689",
+          "area_m2": 9.768975215988492,
+          "base_z_m": 3.0,
+          "floors": 1.0,
+          "gfa_estimate_m2": 9.768975215988492,
+          "roof_type": "平屋顶",
+          "roof_material": "roof_flat",
+          "roof_rise_m": 0.24,
+          "roof_coverage_error": 0,
+          "floor_evidence_source": "原始DWG",
+          "floor_annotation_handle": "2D9EE",
+          "floor_annotation_text": "1",
+          "floor_evidence_mapping": "逐分区直接对应建筑层数清单",
+          "cad_horizontal_area": 9.771154785637652,
+          "cad_area_delta": -0.002179569649159774
+        },
+        {
+          "section_index": 61,
+          "source": "2D7A3",
+          "area_m2": 7.79256022230495,
+          "base_z_m": 3.0,
+          "floors": 1.0,
+          "gfa_estimate_m2": 7.79256022230495,
+          "roof_type": "平屋顶",
+          "roof_material": "roof_flat",
+          "roof_rise_m": 0.24,
+          "roof_coverage_error": 0,
+          "floor_evidence_source": "合理推定",
+          "floor_annotation_handle": "",
+          "floor_annotation_text": "",
+          "floor_evidence_mapping": "逐分区直接对应建筑层数清单",
+          "cad_horizontal_area": 7.794235478302572,
+          "cad_area_delta": -0.0016752559976218606
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "pid": 40521,
+      "cad_representative_source": "2D5F8",
+      "model_name": "建筑050｜2D5F8｜1层",
+      "original_cad_sources": [
+        "2D601",
+        "2D5F8"
+      ],
+      "source_count": 2,
+      "roof_section_count": 2,
+      "floor_range": [
+        1.0,
+        1.0
+      ],
+      "max_floors": 1.0,
+      "height_base_m": 3.0,
+      "floor_area_partition_m2": {
+        "1": 48.01919538785777
+      },
+      "footprint_record_estimate_m2": 48.01919538785777,
+      "gfa_estimate_m2": 48.01919538785777,
+      "legacy_footprint_m2": 48.026,
+      "area_delta_new_minus_legacy_m2": -0.006804612142232713,
+      "naive_max_floor_product_m2": 48.01919538785777,
+      "naive_overestimate_m2": 0.0,
+      "floor_evidence_class": "原图与推定混合",
+      "source_annotation_counts": {
+        "合理推定": 1,
+        "原始DWG": 1
+      },
+      "roof_type_section_counts": {
+        "双坡屋顶": 1,
+        "平屋顶": 1
+      },
+      "windows": 8,
+      "doors": 1,
+      "shopfronts": 0,
+      "opening_floor_counts": {
+        "1": {
+          "门": 1,
+          "窗": 8
+        }
+      },
+      "cad_names": [],
+      "cad_addresses": [
+        "火瓦巷26号附3号"
+      ],
+      "cad_xdata_raw": [
+        "未知,砖,1,未知,10,-99,未知,1",
+        "未知,砖,1,火瓦巷26号附3号,12,-99,未知,1"
+      ],
+      "historical_date": null,
+      "legal_protection_level": null,
+      "representative_annotation_inside_traced_red": true,
+      "representative_annotation_distance_to_red_pixels": 41.13049058120513,
+      "source_closed_polygon_area_fraction_inside_traced_red": 0.9999999999989564,
+      "red_scope_source_checks": [
+        {
+          "source": "2D5F8",
+          "raw_area": 39.485272922070905,
+          "inside_red_fraction": 0.9999999999987308
+        },
+        {
+          "source": "2D601",
+          "raw_area": 8.535859200414954,
+          "inside_red_fraction": 1.0
+        }
+      ],
+      "sections": [
+        {
+          "section_index": 62,
+          "source": "2D5F8",
+          "area_m2": 39.48397260482426,
+          "base_z_m": 3.0,
+          "floors": 1.0,
+          "gfa_estimate_m2": 39.48397260482426,
+          "roof_type": "双坡屋顶",
+          "roof_material": "roof_tile_dark",
+          "roof_rise_m": 1.1560940678205691,
+          "roof_coverage_error": 1.3766765505351941e-14,
+          "floor_evidence_source": "原始DWG",
+          "floor_annotation_handle": "2D9FF",
+          "floor_annotation_text": "1",
+          "floor_evidence_mapping": "逐分区直接对应建筑层数清单",
+          "cad_horizontal_area": 39.485272922070905,
+          "cad_area_delta": -0.001300317246645477
+        },
+        {
+          "section_index": 63,
+          "source": "2D601",
+          "area_m2": 8.535222783033511,
+          "base_z_m": 3.0,
+          "floors": 1.0,
+          "gfa_estimate_m2": 8.535222783033511,
+          "roof_type": "平屋顶",
+          "roof_material": "roof_flat",
+          "roof_rise_m": 0.24,
+          "roof_coverage_error": 0,
+          "floor_evidence_source": "合理推定",
+          "floor_annotation_handle": "",
+          "floor_annotation_text": "",
+          "floor_evidence_mapping": "逐分区直接对应建筑层数清单",
+          "cad_horizontal_area": 8.535859200414954,
+          "cad_area_delta": -0.0006364173814432661
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "pid": 40522,
+      "cad_representative_source": "2D78D",
+      "model_name": "建筑051｜2D78D｜1层",
+      "original_cad_sources": [
+        "2D78D"
+      ],
+      "source_count": 1,
+      "roof_section_count": 1,
+      "floor_range": [
+        1.0,
+        1.0
+      ],
+      "max_floors": 1.0,
+      "height_base_m": 3.0,
+      "floor_area_partition_m2": {
+        "1": 8.558290660951627
+      },
+      "footprint_record_estimate_m2": 8.558290660951627,
+      "gfa_estimate_m2": 8.558290660951627,
+      "legacy_footprint_m2": 8.559,
+      "area_delta_new_minus_legacy_m2": -0.0007093390483721151,
+      "naive_max_floor_product_m2": 8.558290660951627,
+      "naive_overestimate_m2": 0.0,
+      "floor_evidence_class": "合理推定",
+      "source_annotation_counts": {
+        "合理推定": 1
+      },
+      "roof_type_section_counts": {
+        "平屋顶": 1
+      },
+      "windows": 4,
+      "doors": 1,
+      "shopfronts": 0,
+      "opening_floor_counts": {
+        "1": {
+          "门": 1,
+          "窗": 4
+        }
+      },
+      "cad_names": [],
+      "cad_addresses": [
+        "火瓦巷18号"
+      ],
+      "cad_xdata_raw": [
+        "未知,砖,1,火瓦巷18号,10,-99,未知,1"
+      ],
+      "historical_date": null,
+      "legal_protection_level": null,
+      "representative_annotation_inside_traced_red": true,
+      "representative_annotation_distance_to_red_pixels": 231.8899518551394,
+      "source_closed_polygon_area_fraction_inside_traced_red": 1.0000000000000002,
+      "red_scope_source_checks": [
+        {
+          "source": "2D78D",
+          "raw_area": 8.561253638826942,
+          "inside_red_fraction": 1.0000000000000002
+        }
+      ],
+      "sections": [
+        {
+          "section_index": 64,
+          "source": "2D78D",
+          "area_m2": 8.558290660951627,
+          "base_z_m": 3.0,
+          "floors": 1.0,
+          "gfa_estimate_m2": 8.558290660951627,
+          "roof_type": "平屋顶",
+          "roof_material": "roof_flat",
+          "roof_rise_m": 0.24,
+          "roof_coverage_error": 0,
+          "floor_evidence_source": "合理推定",
+          "floor_annotation_handle": "",
+          "floor_annotation_text": "",
+          "floor_evidence_mapping": "逐分区直接对应建筑层数清单",
+          "cad_horizontal_area": 8.561253638826942,
+          "cad_area_delta": -0.002962977875315076
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "pid": 40529,
+      "cad_representative_source": "2D6BD",
+      "model_name": "建筑058｜2D6BD｜2层",
+      "original_cad_sources": [
+        "2D6BD"
+      ],
+      "source_count": 1,
+      "roof_section_count": 1,
+      "floor_range": [
+        2.0,
+        2.0
+      ],
+      "max_floors": 2.0,
+      "height_base_m": 6.0,
+      "floor_area_partition_m2": {
+        "2": 10.777776131889684
+      },
+      "footprint_record_estimate_m2": 10.777776131889684,
+      "gfa_estimate_m2": 21.555552263779372,
+      "legacy_footprint_m2": 10.78,
+      "area_delta_new_minus_legacy_m2": -0.0022238681103150526,
+      "naive_max_floor_product_m2": 21.55555226377937,
+      "naive_overestimate_m2": -3.552713678800501e-15,
+      "floor_evidence_class": "原始DWG",
+      "source_annotation_counts": {
+        "原始DWG": 1
+      },
+      "roof_type_section_counts": {
+        "平屋顶": 1
+      },
+      "windows": 5,
+      "doors": 0,
+      "shopfronts": 0,
+      "opening_floor_counts": {
+        "1": {
+          "窗": 1
+        },
+        "2": {
+          "窗": 4
+        }
+      },
+      "cad_names": [],
+      "cad_addresses": [
+        "火瓦巷18号"
+      ],
+      "cad_xdata_raw": [
+        "未知,砖,2,火瓦巷18号,12,-99,未知,1"
+      ],
+      "historical_date": null,
+      "legal_protection_level": null,
+      "representative_annotation_inside_traced_red": true,
+      "representative_annotation_distance_to_red_pixels": 169.72414713169223,
+      "source_closed_polygon_area_fraction_inside_traced_red": 1.0000000000000002,
+      "red_scope_source_checks": [
+        {
+          "source": "2D6BD",
+          "raw_area": 10.778838803952798,
+          "inside_red_fraction": 1.0000000000000002
+        }
+      ],
+      "sections": [
+        {
+          "section_index": 65,
+          "source": "2D6BD",
+          "area_m2": 10.777776131889684,
+          "base_z_m": 6.0,
+          "floors": 2.0,
+          "gfa_estimate_m2": 21.55555226377937,
+          "roof_type": "平屋顶",
+          "roof_material": "roof_flat",
+          "roof_rise_m": 0.24,
+          "roof_coverage_error": 0,
+          "floor_evidence_source": "原始DWG",
+          "floor_annotation_handle": "2D9EA",
+          "floor_annotation_text": "2",
+          "floor_evidence_mapping": "逐分区直接对应建筑层数清单",
+          "cad_horizontal_area": 10.778838803952798,
+          "cad_area_delta": -0.0010626720631137232
+        }
+      ],
+      "notes": "；门窗清单无门，不等于现实中没有入口"
+    },
+    {
+      "pid": 40544,
+      "cad_representative_source": "2D7B2",
+      "model_name": "建筑073｜2D7B2｜2层",
+      "original_cad_sources": [
+        "2D7B2"
+      ],
+      "source_count": 1,
+      "roof_section_count": 1,
+      "floor_range": [
+        2.0,
+        2.0
+      ],
+      "max_floors": 2.0,
+      "height_base_m": 6.0,
+      "floor_area_partition_m2": {
+        "2": 17.93730774534173
+      },
+      "footprint_record_estimate_m2": 17.93730774534173,
+      "gfa_estimate_m2": 35.87461549068346,
+      "legacy_footprint_m2": 17.94,
+      "area_delta_new_minus_legacy_m2": -0.002692254658271054,
+      "naive_max_floor_product_m2": 35.87461549068346,
+      "naive_overestimate_m2": 0.0,
+      "floor_evidence_class": "原始DWG",
+      "source_annotation_counts": {
+        "原始DWG": 1
+      },
+      "roof_type_section_counts": {
+        "双坡屋顶": 1
+      },
+      "windows": 9,
+      "doors": 1,
+      "shopfronts": 0,
+      "opening_floor_counts": {
+        "1": {
+          "门": 1,
+          "窗": 3
+        },
+        "2": {
+          "窗": 6
+        }
+      },
+      "cad_names": [],
+      "cad_addresses": [
+        "火瓦巷22号-3号"
+      ],
+      "cad_xdata_raw": [
+        "未知,砖,2,火瓦巷22号-3号,12,-99,未知,1"
+      ],
+      "historical_date": null,
+      "legal_protection_level": null,
+      "representative_annotation_inside_traced_red": true,
+      "representative_annotation_distance_to_red_pixels": 64.5651395321763,
+      "source_closed_polygon_area_fraction_inside_traced_red": 0.9999999999977941,
+      "red_scope_source_checks": [
+        {
+          "source": "2D7B2",
+          "raw_area": 17.945933782107534,
+          "inside_red_fraction": 0.9999999999977941
+        }
+      ],
+      "sections": [
+        {
+          "section_index": 66,
+          "source": "2D7B2",
+          "area_m2": 17.93730774534173,
+          "base_z_m": 6.0,
+          "floors": 2.0,
+          "gfa_estimate_m2": 35.87461549068346,
+          "roof_type": "双坡屋顶",
+          "roof_material": "roof_tile_dark",
+          "roof_rise_m": 0.8033799381831326,
+          "roof_coverage_error": 1.7041923427996153e-14,
+          "floor_evidence_source": "原始DWG",
+          "floor_annotation_handle": "2DA05",
+          "floor_annotation_text": "2",
+          "floor_evidence_mapping": "逐分区直接对应建筑层数清单",
+          "cad_horizontal_area": 17.945933782107534,
+          "cad_area_delta": -0.008626036765804201
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "pid": 40547,
+      "cad_representative_source": "2D620",
+      "model_name": "建筑076｜2D620｜1层",
+      "original_cad_sources": [
+        "2D620"
+      ],
+      "source_count": 1,
+      "roof_section_count": 1,
+      "floor_range": [
+        1.0,
+        1.0
+      ],
+      "max_floors": 1.0,
+      "height_base_m": 3.0,
+      "floor_area_partition_m2": {
+        "1": 18.631786826487158
+      },
+      "footprint_record_estimate_m2": 18.631786826487158,
+      "gfa_estimate_m2": 18.631786826487158,
+      "legacy_footprint_m2": 18.635,
+      "area_delta_new_minus_legacy_m2": -0.003213173512843781,
+      "naive_max_floor_product_m2": 18.631786826487158,
+      "naive_overestimate_m2": 0.0,
+      "floor_evidence_class": "合理推定",
+      "source_annotation_counts": {
+        "合理推定": 1
+      },
+      "roof_type_section_counts": {
+        "双坡屋顶": 1
+      },
+      "windows": 4,
+      "doors": 1,
+      "shopfronts": 0,
+      "opening_floor_counts": {
+        "1": {
+          "门": 1,
+          "窗": 4
+        }
+      },
+      "cad_names": [],
+      "cad_addresses": [
+        "火瓦巷26号附3号"
+      ],
+      "cad_xdata_raw": [
+        "未知,砖,1,火瓦巷26号附3号,10,-99,未知,1"
+      ],
+      "historical_date": null,
+      "legal_protection_level": null,
+      "representative_annotation_inside_traced_red": true,
+      "representative_annotation_distance_to_red_pixels": 97.87339097360066,
+      "source_closed_polygon_area_fraction_inside_traced_red": 0.9999999999999998,
+      "red_scope_source_checks": [
+        {
+          "source": "2D620",
+          "raw_area": 18.63431058664516,
+          "inside_red_fraction": 0.9999999999999998
+        }
+      ],
+      "sections": [
+        {
+          "section_index": 67,
+          "source": "2D620",
+          "area_m2": 18.631786826487158,
+          "base_z_m": 3.0,
+          "floors": 1.0,
+          "gfa_estimate_m2": 18.631786826487158,
+          "roof_type": "双坡屋顶",
+          "roof_material": "roof_tile_light",
+          "roof_rise_m": 0.7580341514140883,
+          "roof_coverage_error": 2.220446049250313e-15,
+          "floor_evidence_source": "合理推定",
+          "floor_annotation_handle": "",
+          "floor_annotation_text": "",
+          "floor_evidence_mapping": "逐分区直接对应建筑层数清单",
+          "cad_horizontal_area": 18.63431058664516,
+          "cad_area_delta": -0.002523760158002375
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "pid": 40552,
+      "cad_representative_source": "2D842",
+      "model_name": "建筑081｜2D842｜1层",
+      "original_cad_sources": [
+        "2D848",
+        "2D842"
+      ],
+      "source_count": 2,
+      "roof_section_count": 2,
+      "floor_range": [
+        1.0,
+        1.0
+      ],
+      "max_floors": 1.0,
+      "height_base_m": 3.0,
+      "floor_area_partition_m2": {
+        "1": 92.75748620068988
+      },
+      "footprint_record_estimate_m2": 92.75748620068988,
+      "gfa_estimate_m2": 92.75748620068988,
+      "legacy_footprint_m2": 92.764,
+      "area_delta_new_minus_legacy_m2": -0.0065137993101132,
+      "naive_max_floor_product_m2": 92.75748620068988,
+      "naive_overestimate_m2": 0.0,
+      "floor_evidence_class": "原始DWG",
+      "source_annotation_counts": {
+        "原始DWG": 2
+      },
+      "roof_type_section_counts": {
+        "双坡屋顶": 2
+      },
+      "windows": 11,
+      "doors": 1,
+      "shopfronts": 1,
+      "opening_floor_counts": {
+        "1": {
+          "门": 1,
+          "窗": 11
+        }
+      },
+      "cad_names": [
+        "江苏省外经厅宿舍"
+      ],
+      "cad_addresses": [
+        "火瓦巷25号"
+      ],
+      "cad_xdata_raw": [
+        "江苏省外经厅宿舍,混,1,火瓦巷25号,13,-99,未知,1"
+      ],
+      "historical_date": null,
+      "legal_protection_level": null,
+      "representative_annotation_inside_traced_red": true,
+      "representative_annotation_distance_to_red_pixels": 52.05766693599249,
+      "source_closed_polygon_area_fraction_inside_traced_red": 0.9999999999995194,
+      "red_scope_source_checks": [
+        {
+          "source": "2D842",
+          "raw_area": 68.12511229045897,
+          "inside_red_fraction": 0.9999999999994617
+        },
+        {
+          "source": "2D848",
+          "raw_area": 24.637966972284342,
+          "inside_red_fraction": 0.9999999999996797
+        }
+      ],
+      "sections": [
+        {
+          "section_index": 68,
+          "source": "2D842",
+          "area_m2": 68.12054425606212,
+          "base_z_m": 3.0,
+          "floors": 1.0,
+          "gfa_estimate_m2": 68.12054425606212,
+          "roof_type": "双坡屋顶",
+          "roof_material": "roof_tile_light",
+          "roof_rise_m": 1.5225467322958197,
+          "roof_coverage_error": 5.329070518200751e-15,
+          "floor_evidence_source": "原始DWG",
+          "floor_annotation_handle": "2D924",
+          "floor_annotation_text": "混1",
+          "floor_evidence_mapping": "逐分区直接对应建筑层数清单",
+          "cad_horizontal_area": 68.12511229045897,
+          "cad_area_delta": -0.004568034396854159
+        },
+        {
+          "section_index": 69,
+          "source": "2D848",
+          "area_m2": 24.63694194462776,
+          "base_z_m": 3.0,
+          "floors": 1.0,
+          "gfa_estimate_m2": 24.63694194462776,
+          "roof_type": "双坡屋顶",
+          "roof_material": "roof_tile_red",
+          "roof_rise_m": 0.9521165140864207,
+          "roof_coverage_error": 3.1585845050585704e-14,
+          "floor_evidence_source": "原始DWG",
+          "floor_annotation_handle": "2D925",
+          "floor_annotation_text": "混1",
+          "floor_evidence_mapping": "逐分区直接对应建筑层数清单",
+          "cad_horizontal_area": 24.637966972284342,
+          "cad_area_delta": -0.001025027656581301
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "pid": 40556,
+      "cad_representative_source": "2DA39",
+      "model_name": "建筑085｜2DA39｜4层",
+      "original_cad_sources": [
+        "2DA39"
+      ],
+      "source_count": 1,
+      "roof_section_count": 1,
+      "floor_range": [
+        4.0,
+        4.0
+      ],
+      "max_floors": 4.0,
+      "height_base_m": 12.0,
+      "floor_area_partition_m2": {
+        "4": 29.418776538380293
+      },
+      "footprint_record_estimate_m2": 29.418776538380293,
+      "gfa_estimate_m2": 117.67510615352118,
+      "legacy_footprint_m2": 29.422,
+      "area_delta_new_minus_legacy_m2": -0.00322346161970799,
+      "naive_max_floor_product_m2": 117.67510615352117,
+      "naive_overestimate_m2": -1.4210854715202004e-14,
+      "floor_evidence_class": "原始DWG",
+      "source_annotation_counts": {
+        "原始DWG": 1
+      },
+      "roof_type_section_counts": {
+        "平屋顶": 1
+      },
+      "windows": 20,
+      "doors": 1,
+      "shopfronts": 0,
+      "opening_floor_counts": {
+        "1": {
+          "门": 1,
+          "窗": 3
+        },
+        "2": {
+          "窗": 4
+        },
+        "3": {
+          "窗": 5
+        },
+        "4": {
+          "窗": 8
+        }
+      },
+      "cad_names": [],
+      "cad_addresses": [],
+      "cad_xdata_raw": [
+        "未知,混,4,未知,12,24.10,未知,1"
+      ],
+      "historical_date": null,
+      "legal_protection_level": null,
+      "representative_annotation_inside_traced_red": true,
+      "representative_annotation_distance_to_red_pixels": 18.791656807970167,
+      "source_closed_polygon_area_fraction_inside_traced_red": 0.9824188299146404,
+      "red_scope_source_checks": [
+        {
+          "source": "2DA39",
+          "raw_area": 29.4218632246276,
+          "inside_red_fraction": 0.9824188299146404
+        }
+      ],
+      "sections": [
+        {
+          "section_index": 70,
+          "source": "2DA39",
+          "area_m2": 29.418776538380293,
+          "base_z_m": 12.0,
+          "floors": 4.0,
+          "gfa_estimate_m2": 117.67510615352117,
+          "roof_type": "平屋顶",
+          "roof_material": "roof_flat",
+          "roof_rise_m": 0.24,
+          "roof_coverage_error": 0,
+          "floor_evidence_source": "原始DWG",
+          "floor_annotation_handle": "2DA3F",
+          "floor_annotation_text": "混4",
+          "floor_evidence_mapping": "逐分区直接对应建筑层数清单",
+          "cad_horizontal_area": 29.4218632246276,
+          "cad_area_delta": -0.0030866862473075685
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "pid": 40557,
+      "cad_representative_source": "2D6C9",
+      "model_name": "建筑086｜2D6C9｜1层",
+      "original_cad_sources": [
+        "2D6C9"
+      ],
+      "source_count": 1,
+      "roof_section_count": 1,
+      "floor_range": [
+        1.0,
+        1.0
+      ],
+      "max_floors": 1.0,
+      "height_base_m": 3.0,
+      "floor_area_partition_m2": {
+        "1": 32.2583142367592
+      },
+      "footprint_record_estimate_m2": 32.2583142367592,
+      "gfa_estimate_m2": 32.2583142367592,
+      "legacy_footprint_m2": 32.263,
+      "area_delta_new_minus_legacy_m2": -0.004685763240800611,
+      "naive_max_floor_product_m2": 32.2583142367592,
+      "naive_overestimate_m2": 0.0,
+      "floor_evidence_class": "合理推定",
+      "source_annotation_counts": {
+        "合理推定": 1
+      },
+      "roof_type_section_counts": {
+        "双坡屋顶": 1
+      },
+      "windows": 9,
+      "doors": 1,
+      "shopfronts": 0,
+      "opening_floor_counts": {
+        "1": {
+          "门": 1,
+          "窗": 9
+        }
+      },
+      "cad_names": [],
+      "cad_addresses": [
+        "火瓦巷18号"
+      ],
+      "cad_xdata_raw": [
+        "未知,砖,1,火瓦巷18号,10,-99,未知,1"
+      ],
+      "historical_date": null,
+      "legal_protection_level": null,
+      "representative_annotation_inside_traced_red": true,
+      "representative_annotation_distance_to_red_pixels": 180.8661479346722,
+      "source_closed_polygon_area_fraction_inside_traced_red": 0.9999999999991052,
+      "red_scope_source_checks": [
+        {
+          "source": "2D6C9",
+          "raw_area": 32.26009506085043,
+          "inside_red_fraction": 0.9999999999991052
+        }
+      ],
+      "sections": [
+        {
+          "section_index": 71,
+          "source": "2D6C9",
+          "area_m2": 32.2583142367592,
+          "base_z_m": 3.0,
+          "floors": 1.0,
+          "gfa_estimate_m2": 32.2583142367592,
+          "roof_type": "双坡屋顶",
+          "roof_material": "roof_tile_dark",
+          "roof_rise_m": 1.377975801301968,
+          "roof_coverage_error": 2.6728619317850644e-14,
+          "floor_evidence_source": "合理推定",
+          "floor_annotation_handle": "",
+          "floor_annotation_text": "",
+          "floor_evidence_mapping": "逐分区直接对应建筑层数清单",
+          "cad_horizontal_area": 32.26009506085043,
+          "cad_area_delta": -0.0017808240912344786
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "pid": 40559,
+      "cad_representative_source": "2D538",
+      "model_name": "建筑088｜2D538｜2层",
+      "original_cad_sources": [
+        "2D538"
+      ],
+      "source_count": 1,
+      "roof_section_count": 1,
+      "floor_range": [
+        2.0,
+        2.0
+      ],
+      "max_floors": 2.0,
+      "height_base_m": 6.0,
+      "floor_area_partition_m2": {
+        "2": 36.92474520488239
+      },
+      "footprint_record_estimate_m2": 36.92474520488239,
+      "gfa_estimate_m2": 73.84949040976478,
+      "legacy_footprint_m2": 36.927,
+      "area_delta_new_minus_legacy_m2": -0.002254795117607955,
+      "naive_max_floor_product_m2": 73.84949040976478,
+      "naive_overestimate_m2": 0.0,
+      "floor_evidence_class": "原始DWG",
+      "source_annotation_counts": {
+        "原始DWG": 1
+      },
+      "roof_type_section_counts": {
+        "双坡屋顶": 1
+      },
+      "windows": 10,
+      "doors": 1,
+      "shopfronts": 0,
+      "opening_floor_counts": {
+        "1": {
+          "门": 1,
+          "窗": 3
+        },
+        "2": {
+          "窗": 7
+        }
+      },
+      "cad_names": [],
+      "cad_addresses": [
+        "火瓦巷16号"
+      ],
+      "cad_xdata_raw": [
+        "未知,砖,2,火瓦巷16号,12,-99,未知,1"
+      ],
+      "historical_date": null,
+      "legal_protection_level": null,
+      "representative_annotation_inside_traced_red": true,
+      "representative_annotation_distance_to_red_pixels": 77.63340026780345,
+      "source_closed_polygon_area_fraction_inside_traced_red": 0.9999999999990995,
+      "red_scope_source_checks": [
+        {
+          "source": "2D538",
+          "raw_area": 36.92909740317448,
+          "inside_red_fraction": 0.9999999999990995
+        }
+      ],
+      "sections": [
+        {
+          "section_index": 72,
+          "source": "2D538",
+          "area_m2": 36.92474520488239,
+          "base_z_m": 6.0,
+          "floors": 2.0,
+          "gfa_estimate_m2": 73.84949040976478,
+          "roof_type": "双坡屋顶",
+          "roof_material": "roof_tile_light",
+          "roof_rise_m": 1.179148526535501,
+          "roof_coverage_error": 1.7763568394002505e-14,
+          "floor_evidence_source": "原始DWG",
+          "floor_annotation_handle": "2D9D2",
+          "floor_annotation_text": "2",
+          "floor_evidence_mapping": "逐分区直接对应建筑层数清单",
+          "cad_horizontal_area": 36.92909740317448,
+          "cad_area_delta": -0.0043521982920893265
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "pid": 40560,
+      "cad_representative_source": "2D607",
+      "model_name": "建筑089｜2D607｜2层",
+      "original_cad_sources": [
+        "2D607"
+      ],
+      "source_count": 1,
+      "roof_section_count": 1,
+      "floor_range": [
+        2.0,
+        2.0
+      ],
+      "max_floors": 2.0,
+      "height_base_m": 6.0,
+      "floor_area_partition_m2": {
+        "2": 37.329577483866885
+      },
+      "footprint_record_estimate_m2": 37.329577483866885,
+      "gfa_estimate_m2": 74.65915496773377,
+      "legacy_footprint_m2": 37.335,
+      "area_delta_new_minus_legacy_m2": -0.005422516133116062,
+      "naive_max_floor_product_m2": 74.65915496773377,
+      "naive_overestimate_m2": 0.0,
+      "floor_evidence_class": "原始DWG",
+      "source_annotation_counts": {
+        "原始DWG": 1
+      },
+      "roof_type_section_counts": {
+        "双坡屋顶": 1
+      },
+      "windows": 12,
+      "doors": 1,
+      "shopfronts": 0,
+      "opening_floor_counts": {
+        "1": {
+          "门": 1,
+          "窗": 4
+        },
+        "2": {
+          "窗": 8
+        }
+      },
+      "cad_names": [],
+      "cad_addresses": [],
+      "cad_xdata_raw": [
+        "未知,砖,2,未知,12,-99,未知,1"
+      ],
+      "historical_date": null,
+      "legal_protection_level": null,
+      "representative_annotation_inside_traced_red": true,
+      "representative_annotation_distance_to_red_pixels": 80.2796211099117,
+      "source_closed_polygon_area_fraction_inside_traced_red": 0.9999999999970107,
+      "red_scope_source_checks": [
+        {
+          "source": "2D607",
+          "raw_area": 37.33461163075503,
+          "inside_red_fraction": 0.9999999999970107
+        }
+      ],
+      "sections": [
+        {
+          "section_index": 73,
+          "source": "2D607",
+          "area_m2": 37.329577483866885,
+          "base_z_m": 6.0,
+          "floors": 2.0,
+          "gfa_estimate_m2": 74.65915496773377,
+          "roof_type": "双坡屋顶",
+          "roof_material": "roof_tile_dark",
+          "roof_rise_m": 1.1938650063379743,
+          "roof_coverage_error": 1.2878587085651816e-14,
+          "floor_evidence_source": "原始DWG",
+          "floor_annotation_handle": "2D9F4",
+          "floor_annotation_text": "2",
+          "floor_evidence_mapping": "逐分区直接对应建筑层数清单",
+          "cad_horizontal_area": 37.33461163075503,
+          "cad_area_delta": -0.005034146888142743
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "pid": 40564,
+      "cad_representative_source": "2DA09",
+      "model_name": "建筑093｜2DA09｜2层",
+      "original_cad_sources": [
+        "2DA09"
+      ],
+      "source_count": 1,
+      "roof_section_count": 1,
+      "floor_range": [
+        2.0,
+        2.0
+      ],
+      "max_floors": 2.0,
+      "height_base_m": 6.0,
+      "floor_area_partition_m2": {
+        "2": 46.61225859243855
+      },
+      "footprint_record_estimate_m2": 46.61225859243855,
+      "gfa_estimate_m2": 93.22451718487712,
+      "legacy_footprint_m2": 46.616,
+      "area_delta_new_minus_legacy_m2": -0.0037414075614492504,
+      "naive_max_floor_product_m2": 93.2245171848771,
+      "naive_overestimate_m2": -1.4210854715202004e-14,
+      "floor_evidence_class": "原始DWG",
+      "source_annotation_counts": {
+        "原始DWG": 1
+      },
+      "roof_type_section_counts": {
+        "双坡屋顶": 1
+      },
+      "windows": 14,
+      "doors": 2,
+      "shopfronts": 0,
+      "opening_floor_counts": {
+        "1": {
+          "门": 1,
+          "窗": 5
+        },
+        "2": {
+          "门": 1,
+          "窗": 9
+        }
+      },
+      "cad_names": [],
+      "cad_addresses": [
+        "火瓦巷18号"
+      ],
+      "cad_xdata_raw": [
+        "未知,砖,2,火瓦巷18号,12,-99,未知,1"
+      ],
+      "historical_date": null,
+      "legal_protection_level": null,
+      "representative_annotation_inside_traced_red": true,
+      "representative_annotation_distance_to_red_pixels": 76.17502868254759,
+      "source_closed_polygon_area_fraction_inside_traced_red": 1.000000000002793,
+      "red_scope_source_checks": [
+        {
+          "source": "2DA09",
+          "raw_area": 46.61804800963328,
+          "inside_red_fraction": 1.000000000002793
+        }
+      ],
+      "sections": [
+        {
+          "section_index": 74,
+          "source": "2DA09",
+          "area_m2": 46.61225859243855,
+          "base_z_m": 6.0,
+          "floors": 2.0,
+          "gfa_estimate_m2": 93.2245171848771,
+          "roof_type": "双坡屋顶",
+          "roof_material": "roof_metal",
+          "roof_rise_m": 1.3277037413392936,
+          "roof_coverage_error": 2.0539125955565396e-14,
+          "floor_evidence_source": "原始DWG",
+          "floor_annotation_handle": "2DA13",
+          "floor_annotation_text": "2",
+          "floor_evidence_mapping": "逐分区直接对应建筑层数清单",
+          "cad_horizontal_area": 46.61804800963328,
+          "cad_area_delta": -0.005789417194726809
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "pid": 40566,
+      "cad_representative_source": "2DA1D",
+      "model_name": "建筑095｜2DA1D｜2层",
+      "original_cad_sources": [
+        "2DA1D"
+      ],
+      "source_count": 1,
+      "roof_section_count": 1,
+      "floor_range": [
+        2.0,
+        2.0
+      ],
+      "max_floors": 2.0,
+      "height_base_m": 6.0,
+      "floor_area_partition_m2": {
+        "2": 47.246976800836265
+      },
+      "footprint_record_estimate_m2": 47.246976800836265,
+      "gfa_estimate_m2": 94.49395360167254,
+      "legacy_footprint_m2": 47.253,
+      "area_delta_new_minus_legacy_m2": -0.006023199163735171,
+      "naive_max_floor_product_m2": 94.49395360167253,
+      "naive_overestimate_m2": -1.4210854715202004e-14,
+      "floor_evidence_class": "原始DWG",
+      "source_annotation_counts": {
+        "原始DWG": 1
+      },
+      "roof_type_section_counts": {
+        "双坡屋顶": 1
+      },
+      "windows": 12,
+      "doors": 1,
+      "shopfronts": 1,
+      "opening_floor_counts": {
+        "1": {
+          "门": 1,
+          "窗": 2
+        },
+        "2": {
+          "窗": 10
+        }
+      },
+      "cad_names": [],
+      "cad_addresses": [
+        "火瓦巷18号"
+      ],
+      "cad_xdata_raw": [
+        "未知,砖,2,火瓦巷18号,12,-99,未知,1"
+      ],
+      "historical_date": null,
+      "legal_protection_level": null,
+      "representative_annotation_inside_traced_red": true,
+      "representative_annotation_distance_to_red_pixels": 40.70521013174839,
+      "source_closed_polygon_area_fraction_inside_traced_red": 0.9999999999991986,
+      "red_scope_source_checks": [
+        {
+          "source": "2DA1D",
+          "raw_area": 47.261264981441236,
+          "inside_red_fraction": 0.9999999999991986
+        }
+      ],
+      "sections": [
+        {
+          "section_index": 75,
+          "source": "2DA1D",
+          "area_m2": 47.246976800836265,
+          "base_z_m": 6.0,
+          "floors": 2.0,
+          "gfa_estimate_m2": 94.49395360167253,
+          "roof_type": "双坡屋顶",
+          "roof_material": "roof_tile_light",
+          "roof_rise_m": 1.711519453886595,
+          "roof_coverage_error": 3.608224830031759e-14,
+          "floor_evidence_source": "原始DWG",
+          "floor_annotation_handle": "2DA38",
+          "floor_annotation_text": "2",
+          "floor_evidence_mapping": "逐分区直接对应建筑层数清单",
+          "cad_horizontal_area": 47.261264981441236,
+          "cad_area_delta": -0.014288180604971501
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "pid": 40570,
+      "cad_representative_source": "2D531",
+      "model_name": "建筑099｜2D531｜2层",
+      "original_cad_sources": [
+        "2D531"
+      ],
+      "source_count": 1,
+      "roof_section_count": 1,
+      "floor_range": [
+        2.0,
+        2.0
+      ],
+      "max_floors": 2.0,
+      "height_base_m": 6.0,
+      "floor_area_partition_m2": {
+        "2": 52.54609876532028
+      },
+      "footprint_record_estimate_m2": 52.54609876532028,
+      "gfa_estimate_m2": 105.09219753064058,
+      "legacy_footprint_m2": 52.552,
+      "area_delta_new_minus_legacy_m2": -0.005901234679718925,
+      "naive_max_floor_product_m2": 105.09219753064056,
+      "naive_overestimate_m2": -1.4210854715202004e-14,
+      "floor_evidence_class": "原始DWG",
+      "source_annotation_counts": {
+        "原始DWG": 1
+      },
+      "roof_type_section_counts": {
+        "双坡屋顶": 1
+      },
+      "windows": 8,
+      "doors": 1,
+      "shopfronts": 0,
+      "opening_floor_counts": {
+        "1": {
+          "门": 1,
+          "窗": 2
+        },
+        "2": {
+          "窗": 6
+        }
+      },
+      "cad_names": [],
+      "cad_addresses": [
+        "火瓦巷16号"
+      ],
+      "cad_xdata_raw": [
+        "未知,混,2,火瓦巷16号,12,-99,未知,1"
+      ],
+      "historical_date": null,
+      "legal_protection_level": null,
+      "representative_annotation_inside_traced_red": true,
+      "representative_annotation_distance_to_red_pixels": 42.30130738947876,
+      "source_closed_polygon_area_fraction_inside_traced_red": 1.0000000000030684,
+      "red_scope_source_checks": [
+        {
+          "source": "2D531",
+          "raw_area": 52.55104376441376,
+          "inside_red_fraction": 1.0000000000030684
+        }
+      ],
+      "sections": [
+        {
+          "section_index": 76,
+          "source": "2D531",
+          "area_m2": 52.54609876532028,
+          "base_z_m": 6.0,
+          "floors": 2.0,
+          "gfa_estimate_m2": 105.09219753064056,
+          "roof_type": "双坡屋顶",
+          "roof_material": "roof_metal",
+          "roof_rise_m": 1.5789435189374705,
+          "roof_coverage_error": 2.55351295663786e-14,
+          "floor_evidence_source": "原始DWG",
+          "floor_annotation_handle": "2D9D1",
+          "floor_annotation_text": "混2",
+          "floor_evidence_mapping": "逐分区直接对应建筑层数清单",
+          "cad_horizontal_area": 52.55104376441376,
+          "cad_area_delta": -0.004944999093481783
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "pid": 40574,
+      "cad_representative_source": "2D696",
+      "model_name": "建筑103｜2D696｜2层",
+      "original_cad_sources": [
+        "2D696"
+      ],
+      "source_count": 1,
+      "roof_section_count": 1,
+      "floor_range": [
+        2.0,
+        2.0
+      ],
+      "max_floors": 2.0,
+      "height_base_m": 6.0,
+      "floor_area_partition_m2": {
+        "2": 69.57645411583349
+      },
+      "footprint_record_estimate_m2": 69.57645411583349,
+      "gfa_estimate_m2": 139.15290823166697,
+      "legacy_footprint_m2": 69.578,
+      "area_delta_new_minus_legacy_m2": -0.001545884166517908,
+      "naive_max_floor_product_m2": 139.15290823166697,
+      "naive_overestimate_m2": 0.0,
+      "floor_evidence_class": "原始DWG",
+      "source_annotation_counts": {
+        "原始DWG": 1
+      },
+      "roof_type_section_counts": {
+        "双坡屋顶": 1
+      },
+      "windows": 17,
+      "doors": 1,
+      "shopfronts": 0,
+      "opening_floor_counts": {
+        "1": {
+          "门": 1,
+          "窗": 6
+        },
+        "2": {
+          "窗": 11
+        }
+      },
+      "cad_names": [],
+      "cad_addresses": [
+        "火瓦巷22号-3号"
+      ],
+      "cad_xdata_raw": [
+        "未知,砖,2,火瓦巷22号-3号,12,-99,未知,1"
+      ],
+      "historical_date": null,
+      "legal_protection_level": null,
+      "representative_annotation_inside_traced_red": true,
+      "representative_annotation_distance_to_red_pixels": 131.13705729895554,
+      "source_closed_polygon_area_fraction_inside_traced_red": 0.9999999999991659,
+      "red_scope_source_checks": [
+        {
+          "source": "2D696",
+          "raw_area": 69.58110527954736,
+          "inside_red_fraction": 0.9999999999991659
+        }
+      ],
+      "sections": [
+        {
+          "section_index": 77,
+          "source": "2D696",
+          "area_m2": 69.57645411583349,
+          "base_z_m": 6.0,
+          "floors": 2.0,
+          "gfa_estimate_m2": 139.15290823166697,
+          "roof_type": "双坡屋顶",
+          "roof_material": "roof_tile_red",
+          "roof_rise_m": 1.9619997550069392,
+          "roof_coverage_error": 1.199040866595169e-14,
+          "floor_evidence_source": "原始DWG",
+          "floor_annotation_handle": "2D9F0",
+          "floor_annotation_text": "2",
+          "floor_evidence_mapping": "逐分区直接对应建筑层数清单",
+          "cad_horizontal_area": 69.58110527954736,
+          "cad_area_delta": -0.0046511637138735296
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "pid": 40576,
+      "cad_representative_source": "2D671",
+      "model_name": "建筑105｜2D671｜2层",
+      "original_cad_sources": [
+        "2D671"
+      ],
+      "source_count": 1,
+      "roof_section_count": 1,
+      "floor_range": [
+        2.0,
+        2.0
+      ],
+      "max_floors": 2.0,
+      "height_base_m": 6.0,
+      "floor_area_partition_m2": {
+        "2": 77.29756911741089
+      },
+      "footprint_record_estimate_m2": 77.29756911741089,
+      "gfa_estimate_m2": 154.59513823482177,
+      "legacy_footprint_m2": 77.301,
+      "area_delta_new_minus_legacy_m2": -0.0034308825891145034,
+      "naive_max_floor_product_m2": 154.59513823482177,
+      "naive_overestimate_m2": 0.0,
+      "floor_evidence_class": "原始DWG",
+      "source_annotation_counts": {
+        "原始DWG": 1
+      },
+      "roof_type_section_counts": {
+        "双坡屋顶": 1
+      },
+      "windows": 19,
+      "doors": 1,
+      "shopfronts": 0,
+      "opening_floor_counts": {
+        "1": {
+          "门": 1,
+          "窗": 8
+        },
+        "2": {
+          "窗": 11
+        }
+      },
+      "cad_names": [],
+      "cad_addresses": [
+        "火瓦巷22号-4号"
+      ],
+      "cad_xdata_raw": [
+        "未知,砖,2,火瓦巷22号-4号,12,-99,未知,1"
+      ],
+      "historical_date": null,
+      "legal_protection_level": null,
+      "representative_annotation_inside_traced_red": true,
+      "representative_annotation_distance_to_red_pixels": 178.36660525303537,
+      "source_closed_polygon_area_fraction_inside_traced_red": 1.0000000000018097,
+      "red_scope_source_checks": [
+        {
+          "source": "2D671",
+          "raw_area": 77.30275068218123,
+          "inside_red_fraction": 1.0000000000018097
+        }
+      ],
+      "sections": [
+        {
+          "section_index": 78,
+          "source": "2D671",
+          "area_m2": 77.29756911741089,
+          "base_z_m": 6.0,
+          "floors": 2.0,
+          "gfa_estimate_m2": 154.59513823482177,
+          "roof_type": "双坡屋顶",
+          "roof_material": "roof_tile_dark",
+          "roof_rise_m": 2.009590485732547,
+          "roof_coverage_error": 6.8209327075408055e-15,
+          "floor_evidence_source": "原始DWG",
+          "floor_annotation_handle": "2D9F2",
+          "floor_annotation_text": "2",
+          "floor_evidence_mapping": "逐分区直接对应建筑层数清单",
+          "cad_horizontal_area": 77.30275068218123,
+          "cad_area_delta": -0.005181564770339264
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "pid": 40577,
+      "cad_representative_source": "2D833",
+      "model_name": "建筑106｜2D833｜2层",
+      "original_cad_sources": [
+        "2D833"
+      ],
+      "source_count": 1,
+      "roof_section_count": 1,
+      "floor_range": [
+        2.0,
+        2.0
+      ],
+      "max_floors": 2.0,
+      "height_base_m": 6.0,
+      "floor_area_partition_m2": {
+        "2": 79.81686128647678
+      },
+      "footprint_record_estimate_m2": 79.81686128647678,
+      "gfa_estimate_m2": 159.63372257295356,
+      "legacy_footprint_m2": 79.819,
+      "area_delta_new_minus_legacy_m2": -0.002138713523223146,
+      "naive_max_floor_product_m2": 159.63372257295356,
+      "naive_overestimate_m2": 0.0,
+      "floor_evidence_class": "原始DWG",
+      "source_annotation_counts": {
+        "原始DWG": 1
+      },
+      "roof_type_section_counts": {
+        "四坡屋顶": 1
+      },
+      "windows": 18,
+      "doors": 2,
+      "shopfronts": 0,
+      "opening_floor_counts": {
+        "1": {
+          "门": 1,
+          "窗": 7
+        },
+        "2": {
+          "门": 1,
+          "窗": 11
+        }
+      },
+      "cad_names": [],
+      "cad_addresses": [
+        "火瓦巷26号附3号"
+      ],
+      "cad_xdata_raw": [
+        "未知,混,2,火瓦巷26号附3号,12,-99,未知,1"
+      ],
+      "historical_date": null,
+      "legal_protection_level": null,
+      "representative_annotation_inside_traced_red": true,
+      "representative_annotation_distance_to_red_pixels": 81.57239948969345,
+      "source_closed_polygon_area_fraction_inside_traced_red": 1.0000000000017009,
+      "red_scope_source_checks": [
+        {
+          "source": "2D833",
+          "raw_area": 79.82065199993204,
+          "inside_red_fraction": 1.0000000000017009
+        }
+      ],
+      "sections": [
+        {
+          "section_index": 79,
+          "source": "2D833",
+          "area_m2": 79.81686128647678,
+          "base_z_m": 6.0,
+          "floors": 2.0,
+          "gfa_estimate_m2": 159.63372257295356,
+          "roof_type": "四坡屋顶",
+          "roof_material": "roof_tile_red",
+          "roof_rise_m": 1.9237815364181916,
+          "roof_coverage_error": 0.0,
+          "floor_evidence_source": "原始DWG",
+          "floor_annotation_handle": "2D9F3",
+          "floor_annotation_text": "混2",
+          "floor_evidence_mapping": "逐分区直接对应建筑层数清单",
+          "cad_horizontal_area": 79.82065199993204,
+          "cad_area_delta": -0.00379071345525972
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "pid": 40578,
+      "cad_representative_source": "2D83C",
+      "model_name": "建筑107｜2D83C｜2层",
+      "original_cad_sources": [
+        "2D83C"
+      ],
+      "source_count": 1,
+      "roof_section_count": 2,
+      "floor_range": [
+        2.0,
+        2.0
+      ],
+      "max_floors": 2.0,
+      "height_base_m": 6.0,
+      "floor_area_partition_m2": {
+        "2": 82.072799489775
+      },
+      "footprint_record_estimate_m2": 82.072799489775,
+      "gfa_estimate_m2": 164.14559897955,
+      "legacy_footprint_m2": 82.082,
+      "area_delta_new_minus_legacy_m2": -0.009200510224999903,
+      "naive_max_floor_product_m2": 164.14559897955,
+      "naive_overestimate_m2": 0.0,
+      "floor_evidence_class": "原始DWG",
+      "source_annotation_counts": {
+        "原始DWG": 1
+      },
+      "roof_type_section_counts": {
+        "双坡屋顶": 1,
+        "平屋顶": 1
+      },
+      "windows": 18,
+      "doors": 2,
+      "shopfronts": 1,
+      "opening_floor_counts": {
+        "1": {
+          "门": 1,
+          "窗": 7
+        },
+        "2": {
+          "门": 1,
+          "窗": 11
+        }
+      },
+      "cad_names": [
+        "南京第三中学生活区"
+      ],
+      "cad_addresses": [],
+      "cad_xdata_raw": [
+        "南京第三中学生活区,砖,2,未知,41,-99,未知,1"
+      ],
+      "historical_date": null,
+      "legal_protection_level": null,
+      "representative_annotation_inside_traced_red": true,
+      "representative_annotation_distance_to_red_pixels": 10.891082287146663,
+      "source_closed_polygon_area_fraction_inside_traced_red": 0.9704181935365952,
+      "red_scope_source_checks": [
+        {
+          "source": "2D83C",
+          "raw_area": 82.07554648102752,
+          "inside_red_fraction": 0.9704181935365952
+        }
+      ],
+      "sections": [
+        {
+          "section_index": 80,
+          "source": "2D83C",
+          "area_m2": 82.06603301915699,
+          "base_z_m": 6.0,
+          "floors": 2.0,
+          "gfa_estimate_m2": 164.13206603831398,
+          "roof_type": "双坡屋顶",
+          "roof_material": "roof_metal",
+          "roof_rise_m": 0.7269635065855624,
+          "roof_coverage_error": 9.381384558082573e-15,
+          "floor_evidence_source": "原始DWG",
+          "floor_annotation_handle": "2D9DB",
+          "floor_annotation_text": "2",
+          "floor_evidence_mapping": "逐分区直接对应建筑层数清单",
+          "cad_horizontal_area": 82.07554648102752,
+          "cad_area_delta": -0.00951346187052593
+        },
+        {
+          "section_index": 81,
+          "source": "2D83C-余部",
+          "area_m2": 0.006766470618008169,
+          "base_z_m": 6.0,
+          "floors": 2.0,
+          "gfa_estimate_m2": 0.013532941236016338,
+          "roof_type": "平屋顶",
+          "roof_material": "roof_flat",
+          "roof_rise_m": 0.24,
+          "roof_coverage_error": 0,
+          "floor_evidence_source": "原始DWG",
+          "floor_annotation_handle": "2D9DB",
+          "floor_annotation_text": "2",
+          "floor_evidence_mapping": "余部分段沿用对应建筑/分区层数；不是新增CAD标注",
+          "cad_horizontal_area": null,
+          "cad_area_delta": null
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "pid": 40579,
+      "cad_representative_source": "2D6B3",
+      "model_name": "建筑108｜2D6B3｜1层",
+      "original_cad_sources": [
+        "2D6B3"
+      ],
+      "source_count": 1,
+      "roof_section_count": 1,
+      "floor_range": [
+        1.0,
+        1.0
+      ],
+      "max_floors": 1.0,
+      "height_base_m": 3.0,
+      "floor_area_partition_m2": {
+        "1": 89.2943131823799
+      },
+      "footprint_record_estimate_m2": 89.2943131823799,
+      "gfa_estimate_m2": 89.2943131823799,
+      "legacy_footprint_m2": 89.3,
+      "area_delta_new_minus_legacy_m2": -0.005686817620102147,
+      "naive_max_floor_product_m2": 89.2943131823799,
+      "naive_overestimate_m2": 0.0,
+      "floor_evidence_class": "原始DWG",
+      "source_annotation_counts": {
+        "原始DWG": 1
+      },
+      "roof_type_section_counts": {
+        "双坡屋顶": 1
+      },
+      "windows": 13,
+      "doors": 1,
+      "shopfronts": 0,
+      "opening_floor_counts": {
+        "1": {
+          "门": 1,
+          "窗": 13
+        }
+      },
+      "cad_names": [],
+      "cad_addresses": [
+        "火瓦巷18号"
+      ],
+      "cad_xdata_raw": [
+        "未知,砖,1,火瓦巷18号,12,-99,未知,1"
+      ],
+      "historical_date": null,
+      "legal_protection_level": null,
+      "representative_annotation_inside_traced_red": true,
+      "representative_annotation_distance_to_red_pixels": 199.65124262536384,
+      "source_closed_polygon_area_fraction_inside_traced_red": 1.0000000000007714,
+      "red_scope_source_checks": [
+        {
+          "source": "2D6B3",
+          "raw_area": 89.30093148561252,
+          "inside_red_fraction": 1.0000000000007714
+        }
+      ],
+      "sections": [
+        {
+          "section_index": 82,
+          "source": "2D6B3",
+          "area_m2": 89.2943131823799,
+          "base_z_m": 3.0,
+          "floors": 1.0,
+          "gfa_estimate_m2": 89.2943131823799,
+          "roof_type": "双坡屋顶",
+          "roof_material": "roof_tile_dark",
+          "roof_rise_m": 1.6127024623809847,
+          "roof_coverage_error": 2.886579864025407e-14,
+          "floor_evidence_source": "原始DWG",
+          "floor_annotation_handle": "2D9EB",
+          "floor_annotation_text": "1",
+          "floor_evidence_mapping": "逐分区直接对应建筑层数清单",
+          "cad_horizontal_area": 89.30093148561252,
+          "cad_area_delta": -0.006618303232627909
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "pid": 40581,
+      "cad_representative_source": "2D662",
+      "model_name": "建筑110｜2D662｜2层",
+      "original_cad_sources": [
+        "2D662"
+      ],
+      "source_count": 1,
+      "roof_section_count": 1,
+      "floor_range": [
+        2.0,
+        2.0
+      ],
+      "max_floors": 2.0,
+      "height_base_m": 6.0,
+      "floor_area_partition_m2": {
+        "2": 96.34063499751134
+      },
+      "footprint_record_estimate_m2": 96.34063499751134,
+      "gfa_estimate_m2": 192.6812699950227,
+      "legacy_footprint_m2": 96.346,
+      "area_delta_new_minus_legacy_m2": -0.005365002488659343,
+      "naive_max_floor_product_m2": 192.6812699950227,
+      "naive_overestimate_m2": 0.0,
+      "floor_evidence_class": "原始DWG",
+      "source_annotation_counts": {
+        "原始DWG": 1
+      },
+      "roof_type_section_counts": {
+        "双坡屋顶": 1
+      },
+      "windows": 22,
+      "doors": 2,
+      "shopfronts": 0,
+      "opening_floor_counts": {
+        "1": {
+          "门": 1,
+          "窗": 9
+        },
+        "2": {
+          "门": 1,
+          "窗": 13
+        }
+      },
+      "cad_names": [],
+      "cad_addresses": [
+        "火瓦巷22号-5号"
+      ],
+      "cad_xdata_raw": [
+        "未知,砖,2,火瓦巷22号-5号,12,-99,未知,1"
+      ],
+      "historical_date": null,
+      "legal_protection_level": null,
+      "representative_annotation_inside_traced_red": true,
+      "representative_annotation_distance_to_red_pixels": 181.7802452810211,
+      "source_closed_polygon_area_fraction_inside_traced_red": 0.9999999999999658,
+      "red_scope_source_checks": [
+        {
+          "source": "2D662",
+          "raw_area": 96.34472283654968,
+          "inside_red_fraction": 0.9999999999999658
+        }
+      ],
+      "sections": [
+        {
+          "section_index": 83,
+          "source": "2D662",
+          "area_m2": 96.34063499751134,
+          "base_z_m": 6.0,
+          "floors": 2.0,
+          "gfa_estimate_m2": 192.6812699950227,
+          "roof_type": "双坡屋顶",
+          "roof_material": "roof_metal",
+          "roof_rise_m": 2.29446171284909,
+          "roof_coverage_error": 2.4591439995447217e-14,
+          "floor_evidence_source": "原始DWG",
+          "floor_annotation_handle": "2D9F1",
+          "floor_annotation_text": "2",
+          "floor_evidence_mapping": "逐分区直接对应建筑层数清单",
+          "cad_horizontal_area": 96.34472283654968,
+          "cad_area_delta": -0.004087839038334096
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "pid": 40583,
+      "cad_representative_source": "2D0C6",
+      "model_name": "建筑112｜2D0C6｜2层",
+      "original_cad_sources": [
+        "2D0C6"
+      ],
+      "source_count": 1,
+      "roof_section_count": 1,
+      "floor_range": [
+        2.0,
+        2.0
+      ],
+      "max_floors": 2.0,
+      "height_base_m": 6.0,
+      "floor_area_partition_m2": {
+        "2": 110.76265967804827
+      },
+      "footprint_record_estimate_m2": 110.76265967804827,
+      "gfa_estimate_m2": 221.5253193560965,
+      "legacy_footprint_m2": 110.77,
+      "area_delta_new_minus_legacy_m2": -0.007340321951730289,
+      "naive_max_floor_product_m2": 221.52531935609653,
+      "naive_overestimate_m2": 2.842170943040401e-14,
+      "floor_evidence_class": "原始DWG",
+      "source_annotation_counts": {
+        "原始DWG": 1
+      },
+      "roof_type_section_counts": {
+        "双坡屋顶": 1
+      },
+      "windows": 32,
+      "doors": 2,
+      "shopfronts": 0,
+      "opening_floor_counts": {
+        "1": {
+          "门": 1,
+          "窗": 15
+        },
+        "2": {
+          "门": 1,
+          "窗": 17
+        }
+      },
+      "cad_names": [
+        "江苏省外经厅宿舍"
+      ],
+      "cad_addresses": [
+        "火瓦巷25号"
+      ],
+      "cad_xdata_raw": [
+        "江苏省外经厅宿舍,混,2,火瓦巷25号,13,-99,未知,1"
+      ],
+      "historical_date": null,
+      "legal_protection_level": null,
+      "representative_annotation_inside_traced_red": true,
+      "representative_annotation_distance_to_red_pixels": 60.81075895056537,
+      "source_closed_polygon_area_fraction_inside_traced_red": 0.9999999999979948,
+      "red_scope_source_checks": [
+        {
+          "source": "2D0C6",
+          "raw_area": 110.77100239901603,
+          "inside_red_fraction": 0.9999999999979948
+        }
+      ],
+      "sections": [
+        {
+          "section_index": 84,
+          "source": "2D0C6",
+          "area_m2": 110.76265967804827,
+          "base_z_m": 6.0,
+          "floors": 2.0,
+          "gfa_estimate_m2": 221.52531935609653,
+          "roof_type": "双坡屋顶",
+          "roof_material": "roof_metal",
+          "roof_rise_m": 1.2049589465881336,
+          "roof_coverage_error": 1.9984014443252818e-15,
+          "floor_evidence_source": "原始DWG",
+          "floor_annotation_handle": "2D923",
+          "floor_annotation_text": "混2",
+          "floor_evidence_mapping": "逐分区直接对应建筑层数清单",
+          "cad_horizontal_area": 110.77100239901603,
+          "cad_area_delta": -0.008342720967760897
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "pid": 40587,
+      "cad_representative_source": "2D82B",
+      "model_name": "建筑116｜2D82B｜2层",
+      "original_cad_sources": [
+        "2D82B"
+      ],
+      "source_count": 1,
+      "roof_section_count": 1,
+      "floor_range": [
+        2.0,
+        2.0
+      ],
+      "max_floors": 2.0,
+      "height_base_m": 6.0,
+      "floor_area_partition_m2": {
+        "2": 135.57030163537155
+      },
+      "footprint_record_estimate_m2": 135.57030163537155,
+      "gfa_estimate_m2": 271.1406032707431,
+      "legacy_footprint_m2": 135.57,
+      "area_delta_new_minus_legacy_m2": 0.0003016353715565856,
+      "naive_max_floor_product_m2": 271.1406032707431,
+      "naive_overestimate_m2": 0.0,
+      "floor_evidence_class": "原始DWG",
+      "source_annotation_counts": {
+        "原始DWG": 1
+      },
+      "roof_type_section_counts": {
+        "双坡屋顶": 1
+      },
+      "windows": 36,
+      "doors": 1,
+      "shopfronts": 1,
+      "opening_floor_counts": {
+        "1": {
+          "门": 1,
+          "窗": 16
+        },
+        "2": {
+          "窗": 20
+        }
+      },
+      "cad_names": [],
+      "cad_addresses": [
+        "火瓦巷24号"
+      ],
+      "cad_xdata_raw": [
+        "未知,砖,2,火瓦巷24号,12,-99,未知,1"
+      ],
+      "historical_date": null,
+      "legal_protection_level": null,
+      "representative_annotation_inside_traced_red": true,
+      "representative_annotation_distance_to_red_pixels": 50.43371797745197,
+      "source_closed_polygon_area_fraction_inside_traced_red": 1.0000000000013785,
+      "red_scope_source_checks": [
+        {
+          "source": "2D82B",
+          "raw_area": 135.5774452054673,
+          "inside_red_fraction": 1.0000000000013785
+        }
+      ],
+      "sections": [
+        {
+          "section_index": 85,
+          "source": "2D82B",
+          "area_m2": 135.57030163537155,
+          "base_z_m": 6.0,
+          "floors": 2.0,
+          "gfa_estimate_m2": 271.1406032707431,
+          "roof_type": "双坡屋顶",
+          "roof_material": "roof_tile_red",
+          "roof_rise_m": 1.4547987314223771,
+          "roof_coverage_error": 5.1514348342607263e-14,
+          "floor_evidence_source": "原始DWG",
+          "floor_annotation_handle": "2D9FD",
+          "floor_annotation_text": "2",
+          "floor_evidence_mapping": "逐分区直接对应建筑层数清单",
+          "cad_horizontal_area": 135.5774452054673,
+          "cad_area_delta": -0.007143570095763607
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "pid": 40588,
+      "cad_representative_source": "2D558",
+      "model_name": "建筑117｜2D558｜3层",
+      "original_cad_sources": [
+        "2D558"
+      ],
+      "source_count": 1,
+      "roof_section_count": 1,
+      "floor_range": [
+        3.0,
+        3.0
+      ],
+      "max_floors": 3.0,
+      "height_base_m": 9.0,
+      "floor_area_partition_m2": {
+        "3": 141.62155005671806
+      },
+      "footprint_record_estimate_m2": 141.62155005671806,
+      "gfa_estimate_m2": 424.86465017015416,
+      "legacy_footprint_m2": 141.629,
+      "area_delta_new_minus_legacy_m2": -0.007449943281926608,
+      "naive_max_floor_product_m2": 424.86465017015416,
+      "naive_overestimate_m2": 0.0,
+      "floor_evidence_class": "原始DWG",
+      "source_annotation_counts": {
+        "原始DWG": 1
+      },
+      "roof_type_section_counts": {
+        "双坡屋顶": 1
+      },
+      "windows": 35,
+      "doors": 1,
+      "shopfronts": 1,
+      "opening_floor_counts": {
+        "1": {
+          "门": 1,
+          "窗": 7
+        },
+        "2": {
+          "窗": 13
+        },
+        "3": {
+          "窗": 15
+        }
+      },
+      "cad_names": [],
+      "cad_addresses": [],
+      "cad_xdata_raw": [
+        "未知,混,3,未知,12,21.48,未知,1"
+      ],
+      "historical_date": null,
+      "legal_protection_level": null,
+      "representative_annotation_inside_traced_red": true,
+      "representative_annotation_distance_to_red_pixels": 41.64281433110331,
+      "source_closed_polygon_area_fraction_inside_traced_red": 0.9944511124812344,
+      "red_scope_source_checks": [
+        {
+          "source": "2D558",
+          "raw_area": 141.6306315185706,
+          "inside_red_fraction": 0.9944511124812344
+        }
+      ],
+      "sections": [
+        {
+          "section_index": 86,
+          "source": "2D558",
+          "area_m2": 141.62155005671806,
+          "base_z_m": 9.0,
+          "floors": 3.0,
+          "gfa_estimate_m2": 424.86465017015416,
+          "roof_type": "双坡屋顶",
+          "roof_material": "roof_metal",
+          "roof_rise_m": 1.9072482202162586,
+          "roof_coverage_error": 3.6415315207705135e-14,
+          "floor_evidence_source": "原始DWG",
+          "floor_annotation_handle": "2D9D0",
+          "floor_annotation_text": "混3",
+          "floor_evidence_mapping": "逐分区直接对应建筑层数清单",
+          "cad_horizontal_area": 141.6306315185706,
+          "cad_area_delta": -0.009081461852531447
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "pid": 40624,
+      "cad_representative_source": "3180D",
+      "model_name": "建筑153｜3180D｜2层",
+      "original_cad_sources": [
+        "3180D"
+      ],
+      "source_count": 1,
+      "roof_section_count": 1,
+      "floor_range": [
+        2.0,
+        2.0
+      ],
+      "max_floors": 2.0,
+      "height_base_m": 6.0,
+      "floor_area_partition_m2": {
+        "2": 278.4267499998177
+      },
+      "footprint_record_estimate_m2": 278.4267499998177,
+      "gfa_estimate_m2": 556.8534999996353,
+      "legacy_footprint_m2": 278.427,
+      "area_delta_new_minus_legacy_m2": -0.000250000182347776,
+      "naive_max_floor_product_m2": 556.8534999996353,
+      "naive_overestimate_m2": 0.0,
+      "floor_evidence_class": "原始DWG",
+      "source_annotation_counts": {
+        "原始DWG": 1
+      },
+      "roof_type_section_counts": {
+        "双坡屋顶": 1
+      },
+      "windows": 58,
+      "doors": 3,
+      "shopfronts": 0,
+      "opening_floor_counts": {
+        "1": {
+          "门": 3,
+          "窗": 28
+        },
+        "2": {
+          "窗": 30
+        }
+      },
+      "cad_names": [],
+      "cad_addresses": [],
+      "cad_xdata_raw": [],
+      "historical_date": null,
+      "legal_protection_level": null,
+      "representative_annotation_inside_traced_red": true,
+      "representative_annotation_distance_to_red_pixels": 60.375696908419116,
+      "source_closed_polygon_area_fraction_inside_traced_red": null,
+      "red_scope_source_checks": [],
+      "sections": [
+        {
+          "section_index": 87,
+          "source": "3180D-余部",
+          "area_m2": 278.4267499998177,
+          "base_z_m": 6.0,
+          "floors": 2.0,
+          "gfa_estimate_m2": 556.8534999996353,
+          "roof_type": "双坡屋顶",
+          "roof_material": "roof_tile_dark",
+          "roof_rise_m": 1.938035833057251,
+          "roof_coverage_error": 3.8191672047105385e-14,
+          "floor_evidence_source": "原始DWG",
+          "floor_annotation_handle": "2D922",
+          "floor_annotation_text": "2",
+          "floor_evidence_mapping": "余部分段沿用对应建筑/分区层数；不是新增CAD标注",
+          "cad_horizontal_area": null,
+          "cad_area_delta": null
+        }
+      ],
+      "notes": "仅有开口补绘CAD线3180D；整组屋面为3180D-余部，水平面积未独立几何重建"
+    }
+  ],
+  "boundary_buildings_excluded": [
+    {
+      "pid": 40506,
+      "cad_source": "30DA0",
+      "model_name": "建筑035｜30DA0｜1层",
+      "sources": [
+        "2D546",
+        "2D53F",
+        "30DA0"
+      ],
+      "legacy_area_m2": 38.231,
+      "annotation_inside_traced_red": false,
+      "source_fractions": [
+        {
+          "source": "2D546",
+          "raw_area": 6.015874806751016,
+          "inside_fraction": 0.0
+        },
+        {
+          "source": "2D53F",
+          "raw_area": 8.682262205194016,
+          "inside_fraction": 0.01794196597070769
+        },
+        {
+          "source": "30DA0",
+          "raw_area": 23.53974125432892,
+          "inside_fraction": 0.0004700219404061246
+        }
+      ]
+    },
+    {
+      "pid": 40510,
+      "cad_source": "2CCBB",
+      "model_name": "建筑039｜2CCBB｜1层",
+      "sources": [
+        "2D3A4",
+        "2D584",
+        "2DA28",
+        "2D3AB",
+        "30DB6",
+        "30DB0",
+        "2D4AA",
+        "2D4B6",
+        "2CCBB"
+      ],
+      "legacy_area_m2": 406.548,
+      "annotation_inside_traced_red": false,
+      "source_fractions": [
+        {
+          "source": "2D3A4",
+          "raw_area": 6.754512644988457,
+          "inside_fraction": 0.0
+        },
+        {
+          "source": "2D584",
+          "raw_area": 10.642919355374444,
+          "inside_fraction": 0.980129904193913
+        },
+        {
+          "source": "2DA28",
+          "raw_area": 10.742976448781093,
+          "inside_fraction": 1.000000000000601
+        },
+        {
+          "source": "2D3AB",
+          "raw_area": 13.191510288142101,
+          "inside_fraction": 0.0
+        },
+        {
+          "source": "30DB6",
+          "raw_area": 21.896902419484892,
+          "inside_fraction": 0.0
+        },
+        {
+          "source": "30DB0",
+          "raw_area": 25.566667459894184,
+          "inside_fraction": 0.0
+        },
+        {
+          "source": "2D4AA",
+          "raw_area": 44.419380679524785,
+          "inside_fraction": 0.0
+        },
+        {
+          "source": "2D4B6",
+          "raw_area": 86.6511686593863,
+          "inside_fraction": 0.0
+        },
+        {
+          "source": "2CCBB",
+          "raw_area": 186.71865893992953,
+          "inside_fraction": 0.016591558290929377
+        }
+      ]
+    },
+    {
+      "pid": 40532,
+      "cad_source": "2CD94",
+      "model_name": "建筑061｜2CD94｜1层",
+      "sources": [
+        "2D4FE",
+        "2D4F7",
+        "2CD94"
+      ],
+      "legacy_area_m2": 74.485,
+      "annotation_inside_traced_red": false,
+      "source_fractions": [
+        {
+          "source": "2D4FE",
+          "raw_area": 11.902696182593512,
+          "inside_fraction": 0.9897665135764222
+        },
+        {
+          "source": "2D4F7",
+          "raw_area": 15.697406268305945,
+          "inside_fraction": 1.0000000000014122
+        },
+        {
+          "source": "2CD94",
+          "raw_area": 46.900105338758905,
+          "inside_fraction": 4.7665647827549694e-05
+        }
+      ]
+    },
+    {
+      "pid": 40553,
+      "cad_source": "30DA8",
+      "model_name": "建筑082｜30DA8｜1层",
+      "sources": [
+        "30DA8"
+      ],
+      "legacy_area_m2": 25.284,
+      "annotation_inside_traced_red": false,
+      "source_fractions": [
+        {
+          "source": "30DA8",
+          "raw_area": 25.311878154028655,
+          "inside_fraction": 0.0
+        }
+      ]
+    },
+    {
+      "pid": 40602,
+      "cad_source": "2D4EF",
+      "model_name": "建筑131｜2D4EF｜3层",
+      "sources": [
+        "2D4EF"
+      ],
+      "legacy_area_m2": 307.308,
+      "annotation_inside_traced_red": false,
+      "source_fractions": [
+        {
+          "source": "2D4EF",
+          "raw_area": 307.31349737516507,
+          "inside_fraction": 0.013541671398819434
+        }
+      ]
+    }
+  ],
+  "count_reconciliation": {
+    "target": 41,
+    "boundary": 5,
+    "surrounding": 118,
+    "protected_in_earlier_stage": 46,
+    "later_instances": 164,
+    "earlier_groups": 160,
+    "later_distinct_group_names": 157,
+    "earlier_names_absent": [
+      {
+        "建筑分组": "建筑129｜3244E｜6层",
+        "来源分区": "3244E",
+        "最大层数": "6",
+        "最大高度米": "18.0",
+        "层高米": "3.0",
+        "分区层数": "6",
+        "层数来源": "原始DWG",
+        "占地面积平方米": "303.894"
+      },
+      {
+        "建筑分组": "建筑138｜P289｜18层",
+        "来源分区": "P289",
+        "最大层数": "18",
+        "最大高度米": "54.0",
+        "层高米": "3.0",
+        "分区层数": "18",
+        "层数来源": "合理推定",
+        "占地面积平方米": "144.564"
+      },
+      {
+        "建筑分组": "建筑141｜P315｜18层",
+        "来源分区": "P315",
+        "最大层数": "18",
+        "最大高度米": "54.0",
+        "层高米": "3.0",
+        "分区层数": "18",
+        "层数来源": "合理推定",
+        "占地面积平方米": "280.186"
+      }
+    ],
+    "duplicated_instance_excess": 7,
+    "identity": "164 = 160 - 3 + 7 = 41 + 5 + 118",
+    "duplicates": [
+      {
+        "name": "建筑122｜2D4E1｜2层",
+        "instances": 2
+      },
+      {
+        "name": "建筑125｜2D4E7｜2层",
+        "instances": 2
+      },
+      {
+        "name": "建筑133｜2D8F6｜6层",
+        "instances": 3
+      },
+      {
+        "name": "建筑143｜P293｜18层",
+        "instances": 2
+      },
+      {
+        "name": "建筑146｜P287｜18层",
+        "instances": 3
+      }
+    ],
+    "earlier_source_partitions": 261,
+    "annotations": 263,
+    "extra_annotation_rows": [
+      {
+        "建筑/分区编号": "32397-裙房",
+        "层数": "2",
+        "来源": "合理推定",
+        "原图注记": "",
+        "原图注记句柄": "",
+        "标注坐标X": "129609.5285374108",
+        "标注坐标Y": "144974.62756356096",
+        "标注图层": "建筑层数-推定",
+        "说明": "主体十八层，裙房按两层推定；依据主次体量关系"
+      },
+      {
+        "建筑/分区编号": "3239D-裙房",
+        "层数": "2",
+        "来源": "合理推定",
+        "原图注记": "",
+        "原图注记句柄": "",
+        "标注坐标X": "129619.32648279046",
+        "标注坐标Y": "144923.96600490427",
+        "标注图层": "建筑层数-推定",
+        "说明": "主体十八层，裙房按两层推定；依据主次体量关系"
+      }
+    ],
+    "annotation_record_partition_count": 262,
+    "note_on_262": "层数标注记录另记建筑分区数262；尚无原始分区几何生成脚本，不能将262解释为262栋；CSV对261来源仅多两条裙房注记"
+  },
+  "source_manifest": [
+    {
+      "key": "roof",
+      "path": "repos/huguanyu/urban-block-models/artifacts/街区设计场地立面风貌增强/校验证据/roof-evidence.json",
+      "bytes": 28782,
+      "sha256": "c64f31a7cb265aca1cab4a1857c012dc238825801e820ec3bc546df5b2128256",
+      "workspace_copy_identical": true
+    },
+    {
+      "key": "validation",
+      "path": "repos/huguanyu/urban-block-models/artifacts/街区设计场地立面风貌增强/校验证据/validation.json",
+      "bytes": 3820,
+      "sha256": "e559c12894ebaa08f66d52ed90de9247ca1abcf3a222dc2259000cadca956815",
+      "workspace_copy_identical": true
+    },
+    {
+      "key": "openings",
+      "path": "repos/huguanyu/urban-block-models/artifacts/街区设计场地立面风貌增强/校验证据/opening-schedule.json",
+      "bytes": 125369,
+      "sha256": "501581b52bc5c9d1314ea73096f773d1bfc1e4b2d3eda0829368bde30c900eb1",
+      "workspace_copy_identical": true
+    },
+    {
+      "key": "facade_audit",
+      "path": "repos/huguanyu/urban-block-models/artifacts/街区设计场地立面风貌增强/校验证据/facade-roof-audit.json",
+      "bytes": 388,
+      "sha256": "8255a20befb3c716b87824f4dcd5b192a0423f13c7a6f18359af93c6a50db5df",
+      "workspace_copy_identical": true
+    },
+    {
+      "key": "spec",
+      "path": "repos/huguanyu/urban-block-models/artifacts/街区设计场地立面风貌增强/校验证据/spec-check.json",
+      "bytes": 1222,
+      "sha256": "9511e4ac4950ba643db77999e664d0d1cebcbbcf0e5416d344e8f7eb428ecd65",
+      "workspace_copy_identical": true
+    },
+    {
+      "key": "material_audit",
+      "path": "repos/huguanyu/urban-block-models/artifacts/街区设计场地立面风貌增强/校验证据/material-audit.json",
+      "bytes": 798,
+      "sha256": "7b67b6f55c96634570f927c84b23c2da74f0a26454ff6a017c44f07ee593318f",
+      "workspace_copy_identical": true
+    },
+    {
+      "key": "model_csv",
+      "path": "repos/huguanyu/urban-block-models/artifacts/街区周边建筑细化/建筑屋顶与细化清单.csv",
+      "bytes": 23436,
+      "sha256": "7b6afde4e5038b61db930455946ddd45fa7d10d7b5b98b18c47f77d50f44e2c0",
+      "workspace_copy_identical": true
+    },
+    {
+      "key": "old_csv",
+      "path": "repos/huguanyu/urban-block-models/artifacts/街区模型层线修正版/建筑分组清单.csv",
+      "bytes": 11000,
+      "sha256": "6a9b4c5bbab67554d77aa64554490ae41b25328bb8c62db2382b0ff1c7b4bee6",
+      "workspace_copy_identical": true
+    },
+    {
+      "key": "annotation_csv",
+      "path": "repos/huguanyu/urban-block-models/artifacts/街区建筑层数/建筑层数清单.csv",
+      "bytes": 35683,
+      "sha256": "0c2e3aace48a222ab705a1ef30c5c3b9c8be277f0208373a95ba6c09bfac33ef",
+      "workspace_copy_identical": true
+    },
+    {
+      "key": "correction",
+      "path": "repos/huguanyu/urban-block-models/artifacts/街区模型层线修正版/轮廓修正记录.json",
+      "bytes": 17057,
+      "sha256": "c7c6b8374d96af840eec0f6ab005a0a37a601c34de0abb60212b28ef3bcc8854",
+      "workspace_copy_identical": true
+    },
+    {
+      "key": "solid_validation",
+      "path": "repos/huguanyu/urban-block-models/artifacts/街区模型层线修正版/层线与实体核验.json",
+      "bytes": 101615,
+      "sha256": "a22c48dce64087b2341dac28d21e8837408dd085c9e7054be38076a50110e41b",
+      "workspace_copy_identical": true
+    },
+    {
+      "key": "annotation_record",
+      "path": "repos/huguanyu/urban-block-models/artifacts/街区建筑层数/层数标注记录.json",
+      "bytes": 157710,
+      "sha256": "b988f63cce4f14cb6ea78db0c7ff42f13030f53c8464e63eb775b80884fe1513",
+      "workspace_copy_identical": true
+    },
+    {
+      "key": "old_validation",
+      "path": "repos/huguanyu/urban-block-models/artifacts/街区设计场地建筑风貌细化/校验证据/validation.json",
+      "bytes": 3820,
+      "sha256": "aa78d7bdc9e3104393bee8c390131f258db0f8322e52dec44a3895714e75fd74",
+      "workspace_copy_identical": true
+    },
+    {
+      "key": "old_roof",
+      "path": "repos/huguanyu/urban-block-models/artifacts/街区设计场地建筑风貌细化/校验证据/roof-evidence.json",
+      "bytes": 25494,
+      "sha256": "027abc34b49d4f48e1af43e8b158e2916b35c7fce58ddbe00d603582070cefe5",
+      "workspace_copy_identical": true
+    }
+  ],
+  "title": "火瓦巷设计场地建筑统计",
+  "model_version": "2026-12-03",
+  "scope": "依据既有CAD与模型配套记录核验41组完整模型对象；未严格按红线裁剪；未实测、未重新逐实体读取SKP",
+  "current_scope_addresses": [
+    "火瓦巷16号",
+    "火瓦巷24号",
+    "火瓦巷25号",
+    "火瓦巷26号"
+  ],
+  "scope_authority": "用户最新确认的四门牌与此前红线；CAD登记地址仅用于逐组资料追踪"
+}

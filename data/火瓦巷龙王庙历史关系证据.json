@@ -1,0 +1,606 @@
+{
+  "文档": "南唐宫城、火瓦巷与龙王庙历史关系研究",
+  "整理日期": "2026-12-03",
+  "现行范围": {
+    "门牌": [
+      "火瓦巷16号",
+      "火瓦巷24号",
+      "火瓦巷25号",
+      "火瓦巷26号"
+    ],
+    "边界依据": "用户确认的现行红线",
+    "红线图": "artifacts/设计场地红线范围.png",
+    "历史配准状态": "未统一坐标，不计算历史范围重叠比例"
+  },
+  "命题核验": [
+    {
+      "claim": "现行场地处于南唐宫城核心地段",
+      "source": "开题答辩第4页",
+      "status": "未核实；2009、2011媒体复原以火瓦巷为近似东界，2004核心区说法指向程阁老巷附近",
+      "required": [
+        "宫城范围或边界证据",
+        "核心功能区解释",
+        "与当前红线的对应"
+      ],
+      "checked_sources": [
+        "https://tech.sina.com.cn/d/2009-06-15/17503180375.shtml",
+        "https://news.ifeng.com/c/7faMhb3iXp6",
+        "https://news.sina.com.cn/c/2004-12-08/08564463681s.shtml"
+      ]
+    },
+    {
+      "claim": "龙王庙属于元代层积",
+      "source": "开题答辩第2页",
+      "status": "未核实；开题列为线索，没有取得元代建庙或祭祀活动的原始证据",
+      "required": [
+        "南京相关龙王庙的同名消歧",
+        "建庙与改建原文",
+        "历史庙址定位"
+      ],
+      "checked_sources": [
+        "artifacts/火瓦巷开题答辩原始资料.pdf"
+      ]
+    },
+    {
+      "claim": "火瓦巷名称与明代烧瓦有关",
+      "source": "开题第4页及雨花台网站转载报道",
+      "status": "公开报道记载；生产原典、窑址及四门牌具体位置未核实",
+      "required": [
+        "地方志或地名文献",
+        "具体烧制地点",
+        "与现行街道的对应"
+      ],
+      "checked_sources": [
+        "https://yht.nanjing.gov.cn/rednanjing/hsbb/202504/t20250410_5118989.html"
+      ]
+    },
+    {
+      "claim": "龙王庙旧址沿用南唐宫城空间",
+      "source": null,
+      "status": "未核实；未取得明确旧址沿用记载或精确叠合证据",
+      "required": [
+        "明确旧址沿用或转用记载",
+        "可定位的旧址范围"
+      ],
+      "checked_sources": []
+    },
+    {
+      "claim": "现存建筑直接延续宫城或庙宇实体",
+      "source": null,
+      "status": "未核实；无逐栋实体证据",
+      "required": [
+        "建筑或构件的实体同一性",
+        "建造与改建年代证据"
+      ],
+      "checked_sources": []
+    },
+    {
+      "claim": "方志卷五地名并列龙王庙与火瓦巷",
+      "status": "在线OCR已读；未核影印原页，不用于精确定位",
+      "checked_sources": [
+        "https://www.shidianguji.com/ens/book/NLG312001076230/chapter/1ljvtmuqo1kw6"
+      ]
+    },
+    {
+      "claim": "雍正七年炮厂改建龙王庙",
+      "status": "个人博客转引；目标方志原页、卷次、篇名、页码未核，不作独立始建年认定",
+      "checked_sources": [
+        "https://blog.sina.com.cn/s/blog_63f6753c0102ynbq.html"
+      ]
+    },
+    {
+      "claim": "水西门惠泽龙王庙碑可用于火瓦巷龙王庙断代",
+      "status": "未建立同名实体对应，不采用",
+      "checked_sources": [
+        "https://www.shidianguji.com/ens/book/NLG312001076230/chapter/1ljvtnjkvft49"
+      ]
+    }
+  ],
+  "CAD地址复查": {
+    "来源": "前一轮已提取的CAD门牌和名称记录，本轮复查；非本次重新逐实体测绘",
+    "记录数": 96,
+    "地址取值": [
+      "龙王庙12号;龙王庙14号",
+      "龙王庙16号",
+      "龙王庙2号",
+      "龙王庙3号",
+      "龙王庙5号-7号"
+    ],
+    "无地址地名标注计数": {
+      "龙王庙": 8,
+      "龙王庙前": 6
+    },
+    "统计单位限制": "重复记录及标注不得按栋数或庙宇数量解释",
+    "坐标限制": "既有提取涉及图框外或块内位置，坐标变换未核，不叠加现行红线",
+    "提取记录": [
+      {
+        "cad_handle": "293",
+        "name": "房产经营总公司开发一公司",
+        "address": "龙王庙16号"
+      },
+      {
+        "cad_handle": "299",
+        "name": "未知",
+        "address": "龙王庙12号;龙王庙14号"
+      },
+      {
+        "cad_handle": "366",
+        "name": "未知",
+        "address": "龙王庙2号"
+      },
+      {
+        "cad_handle": "36D",
+        "name": "未知",
+        "address": "龙王庙2号"
+      },
+      {
+        "cad_handle": "375",
+        "name": "未知",
+        "address": "龙王庙2号"
+      },
+      {
+        "cad_handle": "37E",
+        "name": "未知",
+        "address": "龙王庙2号"
+      },
+      {
+        "cad_handle": "386",
+        "name": "未知",
+        "address": "龙王庙2号"
+      },
+      {
+        "cad_handle": "3B7",
+        "name": "未知",
+        "address": "龙王庙3号"
+      },
+      {
+        "cad_handle": "4D1",
+        "name": "未知",
+        "address": "龙王庙5号-7号"
+      },
+      {
+        "cad_handle": "4E2",
+        "name": "未知",
+        "address": "龙王庙5号-7号"
+      },
+      {
+        "cad_handle": "4ED",
+        "name": "未知",
+        "address": "龙王庙5号-7号"
+      },
+      {
+        "cad_handle": "D20",
+        "name": "未知",
+        "address": "龙王庙2号"
+      },
+      {
+        "cad_handle": "D27",
+        "name": "未知",
+        "address": "龙王庙2号"
+      },
+      {
+        "cad_handle": "D73",
+        "name": "未知",
+        "address": "龙王庙3号"
+      },
+      {
+        "cad_handle": "D7C",
+        "name": "未知",
+        "address": "龙王庙2号"
+      },
+      {
+        "cad_handle": "FDE",
+        "name": "龙王庙",
+        "address": "未知"
+      },
+      {
+        "cad_handle": "1207",
+        "name": "未知",
+        "address": "龙王庙5号-7号"
+      },
+      {
+        "cad_handle": "12C5",
+        "name": "未知",
+        "address": "龙王庙12号;龙王庙14号"
+      },
+      {
+        "cad_handle": "12DB",
+        "name": "未知",
+        "address": "龙王庙3号"
+      },
+      {
+        "cad_handle": "140B",
+        "name": "房产经营总公司开发一公司",
+        "address": "龙王庙16号"
+      },
+      {
+        "cad_handle": "1449",
+        "name": "未知",
+        "address": "龙王庙2号"
+      },
+      {
+        "cad_handle": "1450",
+        "name": "未知",
+        "address": "龙王庙2号"
+      },
+      {
+        "cad_handle": "184D",
+        "name": "未知",
+        "address": "龙王庙2号"
+      },
+      {
+        "cad_handle": "1854",
+        "name": "未知",
+        "address": "龙王庙2号"
+      },
+      {
+        "cad_handle": "1894",
+        "name": "未知",
+        "address": "龙王庙3号"
+      },
+      {
+        "cad_handle": "18A1",
+        "name": "未知",
+        "address": "龙王庙2号"
+      },
+      {
+        "cad_handle": "1B75",
+        "name": "龙王庙前",
+        "address": "未知"
+      },
+      {
+        "cad_handle": "1C98",
+        "name": "龙王庙前",
+        "address": "未知"
+      },
+      {
+        "cad_handle": "1C9C",
+        "name": "龙王庙前",
+        "address": "未知"
+      },
+      {
+        "cad_handle": "1CE1",
+        "name": "龙王庙",
+        "address": "未知"
+      },
+      {
+        "cad_handle": "1CEA",
+        "name": "龙王庙",
+        "address": "未知"
+      },
+      {
+        "cad_handle": "1CF4",
+        "name": "龙王庙",
+        "address": "未知"
+      },
+      {
+        "cad_handle": "2CEA6",
+        "name": "未知",
+        "address": "龙王庙2号"
+      },
+      {
+        "cad_handle": "2CEAD",
+        "name": "未知",
+        "address": "龙王庙2号"
+      },
+      {
+        "cad_handle": "2CEB5",
+        "name": "未知",
+        "address": "龙王庙2号"
+      },
+      {
+        "cad_handle": "2CEBE",
+        "name": "未知",
+        "address": "龙王庙2号"
+      },
+      {
+        "cad_handle": "2CEC6",
+        "name": "未知",
+        "address": "龙王庙2号"
+      },
+      {
+        "cad_handle": "2D011",
+        "name": "未知",
+        "address": "龙王庙5号-7号"
+      },
+      {
+        "cad_handle": "2D022",
+        "name": "未知",
+        "address": "龙王庙5号-7号"
+      },
+      {
+        "cad_handle": "2D02D",
+        "name": "未知",
+        "address": "龙王庙5号-7号"
+      },
+      {
+        "cad_handle": "2D860",
+        "name": "未知",
+        "address": "龙王庙2号"
+      },
+      {
+        "cad_handle": "2D867",
+        "name": "未知",
+        "address": "龙王庙2号"
+      },
+      {
+        "cad_handle": "2D8BC",
+        "name": "未知",
+        "address": "龙王庙2号"
+      },
+      {
+        "cad_handle": "2DB1E",
+        "name": "龙王庙",
+        "address": "未知"
+      },
+      {
+        "cad_handle": "2DD47",
+        "name": "未知",
+        "address": "龙王庙5号-7号"
+      },
+      {
+        "cad_handle": "2DF89",
+        "name": "未知",
+        "address": "龙王庙2号"
+      },
+      {
+        "cad_handle": "2DF90",
+        "name": "未知",
+        "address": "龙王庙2号"
+      },
+      {
+        "cad_handle": "2E38D",
+        "name": "未知",
+        "address": "龙王庙2号"
+      },
+      {
+        "cad_handle": "2E394",
+        "name": "未知",
+        "address": "龙王庙2号"
+      },
+      {
+        "cad_handle": "2E3E1",
+        "name": "未知",
+        "address": "龙王庙2号"
+      },
+      {
+        "cad_handle": "2E6B5",
+        "name": "龙王庙前",
+        "address": "未知"
+      },
+      {
+        "cad_handle": "2E7D8",
+        "name": "龙王庙前",
+        "address": "未知"
+      },
+      {
+        "cad_handle": "2E7DC",
+        "name": "龙王庙前",
+        "address": "未知"
+      },
+      {
+        "cad_handle": "2E821",
+        "name": "龙王庙",
+        "address": "未知"
+      },
+      {
+        "cad_handle": "2E82A",
+        "name": "龙王庙",
+        "address": "未知"
+      },
+      {
+        "cad_handle": "2E834",
+        "name": "龙王庙",
+        "address": "未知"
+      },
+      {
+        "cad_handle": "323EA",
+        "name": "未知",
+        "address": "龙王庙3号"
+      },
+      {
+        "cad_handle": "323F0",
+        "name": "未知",
+        "address": "龙王庙3号"
+      },
+      {
+        "cad_handle": "3241E",
+        "name": "未知",
+        "address": "龙王庙3号"
+      },
+      {
+        "cad_handle": "32429",
+        "name": "未知",
+        "address": "龙王庙3号"
+      },
+      {
+        "cad_handle": "32432",
+        "name": "未知",
+        "address": "龙王庙3号"
+      },
+      {
+        "cad_handle": "32438",
+        "name": "未知",
+        "address": "龙王庙3号"
+      },
+      {
+        "cad_handle": "3245A",
+        "name": "未知",
+        "address": "龙王庙3号"
+      },
+      {
+        "cad_handle": "32462",
+        "name": "未知",
+        "address": "龙王庙3号"
+      },
+      {
+        "cad_handle": "3264A",
+        "name": "房产经营总公司开发一公司",
+        "address": "龙王庙16号"
+      },
+      {
+        "cad_handle": "3264B",
+        "name": "房产经营总公司开发一公司",
+        "address": "龙王庙16号"
+      },
+      {
+        "cad_handle": "3264C",
+        "name": "房产经营总公司开发一公司",
+        "address": "龙王庙16号"
+      },
+      {
+        "cad_handle": "3264E",
+        "name": "未知",
+        "address": "龙王庙12号;龙王庙14号"
+      },
+      {
+        "cad_handle": "3264F",
+        "name": "未知",
+        "address": "龙王庙12号;龙王庙14号"
+      },
+      {
+        "cad_handle": "32650",
+        "name": "未知",
+        "address": "龙王庙12号;龙王庙14号"
+      },
+      {
+        "cad_handle": "32651",
+        "name": "未知",
+        "address": "龙王庙12号;龙王庙14号"
+      },
+      {
+        "cad_handle": "32652",
+        "name": "未知",
+        "address": "龙王庙12号;龙王庙14号"
+      },
+      {
+        "cad_handle": "32653",
+        "name": "未知",
+        "address": "龙王庙12号;龙王庙14号"
+      },
+      {
+        "cad_handle": "32654",
+        "name": "未知",
+        "address": "龙王庙12号;龙王庙14号"
+      },
+      {
+        "cad_handle": "32668",
+        "name": "未知",
+        "address": "龙王庙12号;龙王庙14号"
+      },
+      {
+        "cad_handle": "32669",
+        "name": "未知",
+        "address": "龙王庙12号;龙王庙14号"
+      },
+      {
+        "cad_handle": "3266A",
+        "name": "未知",
+        "address": "龙王庙12号;龙王庙14号"
+      },
+      {
+        "cad_handle": "3266B",
+        "name": "未知",
+        "address": "龙王庙12号;龙王庙14号"
+      },
+      {
+        "cad_handle": "3266C",
+        "name": "未知",
+        "address": "龙王庙12号;龙王庙14号"
+      },
+      {
+        "cad_handle": "3266D",
+        "name": "未知",
+        "address": "龙王庙12号;龙王庙14号"
+      },
+      {
+        "cad_handle": "3266E",
+        "name": "未知",
+        "address": "龙王庙12号;龙王庙14号"
+      },
+      {
+        "cad_handle": "3266F",
+        "name": "未知",
+        "address": "龙王庙12号;龙王庙14号"
+      },
+      {
+        "cad_handle": "32670",
+        "name": "未知",
+        "address": "龙王庙12号;龙王庙14号"
+      },
+      {
+        "cad_handle": "32671",
+        "name": "未知",
+        "address": "龙王庙12号;龙王庙14号"
+      },
+      {
+        "cad_handle": "32672",
+        "name": "未知",
+        "address": "龙王庙12号;龙王庙14号"
+      },
+      {
+        "cad_handle": "32673",
+        "name": "未知",
+        "address": "龙王庙12号;龙王庙14号"
+      },
+      {
+        "cad_handle": "32674",
+        "name": "未知",
+        "address": "龙王庙12号;龙王庙14号"
+      },
+      {
+        "cad_handle": "32675",
+        "name": "未知",
+        "address": "龙王庙12号;龙王庙14号"
+      },
+      {
+        "cad_handle": "32676",
+        "name": "未知",
+        "address": "龙王庙12号;龙王庙14号"
+      },
+      {
+        "cad_handle": "32677",
+        "name": "未知",
+        "address": "龙王庙12号;龙王庙14号"
+      },
+      {
+        "cad_handle": "32678",
+        "name": "未知",
+        "address": "龙王庙12号;龙王庙14号"
+      },
+      {
+        "cad_handle": "32679",
+        "name": "未知",
+        "address": "龙王庙12号;龙王庙14号"
+      },
+      {
+        "cad_handle": "3267B",
+        "name": "未知",
+        "address": "龙王庙12号;龙王庙14号"
+      },
+      {
+        "cad_handle": "3267C",
+        "name": "房产经营总公司开发一公司",
+        "address": "龙王庙16号"
+      },
+      {
+        "cad_handle": "3267D",
+        "name": "房产经营总公司开发一公司",
+        "address": "龙王庙16号"
+      },
+      {
+        "cad_handle": "3267E",
+        "name": "房产经营总公司开发一公司",
+        "address": "龙王庙16号"
+      }
+    ]
+  },
+  "来源独立性说明": "2009与2011年宫城报道均来自胡玉梅的现代快报，转载域名不同不能视为独立考古互证；古籍OCR与个人博客转引分别保留证据层级",
+  "学术文献补核": {
+    "标题": "南京发现五代南唐宫遗址",
+    "链接": "https://www.zhangqiaokeyan.com/academic-journal-cn_southeast-culture_thesis/0201284207330.html",
+    "实际阅读": "504超时错误页，未取得论文正文或原图",
+    "使用限制": "仅作为后续取证入口；作者、刊期、页码待原件核准，不采用搜索摘要中的范围、地址或年代",
+    "是否提升边界证据等级": false
+  }
+}
